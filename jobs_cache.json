@@ -4,14 +4,20 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:17:14.652Z"
+    "updated_at": "2026-09-25T21:17:14.652Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Wastewater-Infrastructure-Planning-Business-Leader-Toronto-ON/1281151101/",
+    "last_seen": "2026-12-07"
   },
   "c5d515e71cf7877d": {
     "title": "Project Manager - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:17:28.896Z"
+    "updated_at": "2026-09-25T21:17:28.896Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Project-Manager-WaterWastewater-ON/1255666401/",
+    "last_seen": "2026-12-07"
   },
   "8adef1fb45d5a543": {
     "title": "Project Director - Water/Wastewater",
@@ -52,7 +58,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:17:32.953Z"
+    "updated_at": "2026-09-25T21:17:32.953Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-I&C-Engineer-WaterWastewater-Treatment-ON/1412419233/",
+    "last_seen": "2026-12-07"
   },
   "ae279bed52010802": {
     "title": "Mechanical Commissioning Project Specialist",
@@ -142,7 +151,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:18:05.496Z"
+    "updated_at": "2026-09-25T21:18:05.496Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "57172b241a988405": {
     "title": "Project Engineer",
@@ -270,13 +282,6 @@
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:18:32.474Z"
   },
-  "d670f3c31b7e9a0e": {
-    "title": "Kanin Energy is seeking a motivated Project Engineer to support the development and execution of industrial decarbonization and power generation projects across North America.\n\nThe successful candidate will work closely with project managers, engineering partners, ...",
-    "company": "Kanin Energy",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:18:36.194Z"
-  },
   "51688d63fd3d5ce5": {
     "title": "Capital Consultant - AMENDMENT",
     "company": "City of Calgary",
@@ -294,12 +299,6 @@
   "2ce6d8b0ea80c60e": {
     "title": "Engagement Manager",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-09-24"
-  },
-  "b10d11c4d9099929": {
-    "title": "Kanin Energy is seeking an Administrative Assistant to support administrative operations and business development activities. This role reports directly to the Senior Business Operations Administrator.  ast-paced, growth-oriented environment.",
-    "company": "Kanin Energy",
     "status": "new",
     "first_seen": "2026-09-24"
   },
@@ -498,13 +497,6 @@
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:20:41.312Z"
   },
-  "09d8d3186750c8c9": {
-    "title": "Search jobs by all locations",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:20:46.277Z"
-  },
   "1e21c08e50e18a7d": {
     "title": "Stormwater Pollution Prevention Specialist",
     "company": "City of Calgary",
@@ -517,14 +509,10 @@
     "company": "Sight Machine",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:20:57.407Z"
-  },
-  "0d574bc00edc29e6": {
-    "title": "Colorado, Denver, & Boulder jobs",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:20:59.080Z"
+    "updated_at": "2026-09-25T21:20:57.407Z",
+    "source": "sight_machine",
+    "url": "https://ats.rippling.com/en-GB/sightmachine/jobs/97bb5608-4b8e-48c8-bf45-30db521c6709",
+    "last_seen": "2026-12-07"
   },
   "d38be88f79fd1e7e": {
     "title": "Senior Field Engineer (Pre-Sales/Forward Deployed)",
@@ -533,26 +521,12 @@
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:23:02.564Z"
   },
-  "95661dfe3ba92c5c": {
-    "title": "View job",
-    "company": "Sight Machine",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:04.671Z"
-  },
   "82ecac4909688ef3": {
     "title": "Sr. Project Manager - Industrial Manufacturing",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
     "updated_at": "2026-11-20T14:41:17.612Z"
-  },
-  "b6763dfc25e2f9b5": {
-    "title": "Explore all open positions",
-    "company": "Cognite",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:06.329Z"
   },
   "606ec2645e6e1621": {
     "title": "Design Lead",
@@ -573,76 +547,10 @@
     "company": "Black & Veatch",
     "status": "applied",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:18.448Z"
-  },
-  "aa3a034aa161ab38": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:29.143Z"
-  },
-  "ce895f1493b09b43": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:29.826Z"
-  },
-  "b9820abe818823e4": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:30.351Z"
-  },
-  "7cc08b273b4e3463": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:31.462Z"
-  },
-  "3489852eac9e0ae0": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:32.518Z"
-  },
-  "30499dcfd0c5655c": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:33.126Z"
-  },
-  "066dff9ddc008d86": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:34.282Z"
-  },
-  "71cdaf753ce37383": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:34.813Z"
-  },
-  "a9198903c481f69a": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:36.898Z"
-  },
-  "7b72dea099cb1b6b": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-09-24"
+    "updated_at": "2026-09-25T21:23:18.448Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Sr_-Project-Engineering-Manager-Power-Generation-ON/1383835433/",
+    "last_seen": "2026-12-07"
   },
   "c39962a825780db2": {
     "title": "Principal Customer Success Manager",
@@ -665,19 +573,15 @@
     "first_seen": "2026-09-24",
     "updated_at": "2026-11-20T14:42:37.021Z"
   },
-  "a1e770897f3ca67d": {
-    "title": "Skip Branding",
-    "company": "Hexagon",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:44.084Z"
-  },
   "b798d9c380e2f54c": {
     "title": "Senior Structural Engineer - Industrial Water",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:41.586Z"
+    "updated_at": "2026-09-25T21:23:41.586Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Senior-Structural-Engineer-Industrial-Water-ON/1420470233/",
+    "last_seen": "2026-12-07"
   },
   "726d1b9a538ffd6f": {
     "title": "Sr EPC Project Director - Advanced Power Generation",
@@ -759,20 +663,6 @@
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:23:55.372Z"
   },
-  "b16d88088f1d8a26": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:58.792Z"
-  },
-  "9c3b2ed2d0e8b544": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:57.877Z"
-  },
   "bc322e64121f6993": {
     "title": "Project Engineering Manager (REG) - Industrial Water",
     "company": "Black & Veatch",
@@ -785,7 +675,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-10-20T17:57:47.276Z"
+    "updated_at": "2026-10-20T17:57:47.276Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Ann-Arbor-Distribution-Project-Manager-MI-48103/1423580433/",
+    "last_seen": "2026-12-07"
   },
   "f8e287a338bd8d8d": {
     "title": "Transactions Manager",
@@ -812,7 +705,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:24:09.458Z"
+    "updated_at": "2026-09-25T21:24:09.458Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Overland-Park-AI-Program-Manager-Power-Delivery-&-Grid-KS-66062/1400049433/",
+    "last_seen": "2026-12-07"
   },
   "31ac606f51787b75": {
     "title": "Lead Consultant (Forward Deployed Engineer)",
@@ -826,7 +722,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:24:39.758Z"
+    "updated_at": "2026-09-25T21:24:39.758Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Electrical-Project-Engineer-Substation-ON/1403584833/",
+    "last_seen": "2026-12-07"
   },
   "5897a184149f866f": {
     "title": "Operations & Maintenance Substation Specialist",
@@ -854,33 +753,12 @@
     "status": "new",
     "first_seen": "2026-09-24"
   },
-  "a4d777d8d97d717e": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:24:43.096Z"
-  },
   "39c98c2478e41ded": {
     "title": "Senior Lead Consultant (Cloud Architect)",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:24:44.385Z"
-  },
-  "8a98ab7c9b169441": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:24:55.958Z"
-  },
-  "39c3ceea358cab48": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:24:57.728Z"
   },
   "bb510ffb3bb08fcd": {
     "title": "Senior Construction Manager - Tunnels - Toronto",
@@ -894,7 +772,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:25:03.466Z"
+    "updated_at": "2026-09-25T21:25:03.466Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Solar-Production-Estimate-Subject-Matter-Expert-ON/1289495301/",
+    "last_seen": "2026-12-07"
   },
   "41cf5ed9ef4ba3f1": {
     "title": "Mechanical Engineer - Nuclear Power",
@@ -902,13 +783,6 @@
     "status": "dismissed",
     "first_seen": "2026-09-24",
     "updated_at": "2026-09-25T21:25:05.183Z"
-  },
-  "c69112540f4da0f4": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:25:06.241Z"
   },
   "93d915050399e78f": {
     "title": "Senior Lead Consultant (Databricks)",
@@ -936,7 +810,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:25:11.251Z"
+    "updated_at": "2026-09-25T21:25:11.251Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Civil-Engineer-Water-ON/1425419933/",
+    "last_seen": "2026-12-07"
   },
   "ef7ea9fed4420260": {
     "title": "Substation Automation Engineer - Grid Modernization (IEC 61850)",
@@ -964,42 +841,60 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:25:17.627Z"
+    "updated_at": "2026-09-25T21:25:17.627Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Staff-Electrical-Engineer-Nuclear-Power-Toronto-ON/1401016433/",
+    "last_seen": "2026-12-07"
   },
   "c394026a1b537cf7": {
     "title": "Project Engineering Manager - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-10-20T17:58:47.821Z"
+    "updated_at": "2026-10-20T17:58:47.821Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Fayetteville-Project-Engineering-Manager-WaterWastewater-AR-72701/1426337733/",
+    "last_seen": "2026-12-07"
   },
   "a71df3f7e011c455": {
     "title": "Project Manager - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:04:52.312Z"
+    "updated_at": "2026-09-25T21:04:52.312Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Gaithersburg-Project-Manager-WaterWastewater-MD/1255666301/",
+    "last_seen": "2026-12-07"
   },
   "44377e9a8e00598f": {
     "title": "Project Director - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:05:17.083Z"
+    "updated_at": "2026-09-25T21:05:17.083Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Arlington-Project-Director-WaterWastewater-VA-22201/1417938433/",
+    "last_seen": "2026-12-07"
   },
   "8b175c7beecf8bae": {
     "title": "Project Manager - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-10-20T17:58:48.214Z"
+    "updated_at": "2026-10-20T17:58:48.214Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Fayetteville-Project-Manager-WaterWastewater-AR-72701/1438094733/",
+    "last_seen": "2026-12-07"
   },
   "3c289000fd1b1a34": {
     "title": "Project Director - Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:02.488Z"
+    "updated_at": "2026-09-25T21:06:02.488Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Memphis-Project-Director-WaterWastewater-TN-37501/1396113433/",
+    "last_seen": "2026-12-07"
   },
   "523817899ed32351": {
     "title": "Project Manager - Water/Wastewater",
@@ -1013,7 +908,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:12.314Z"
+    "updated_at": "2026-09-25T21:06:12.314Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Nashville-Project-Director-WaterWastewater-TN-37201/1429862933/",
+    "last_seen": "2026-12-07"
   },
   "dbc157cb623cd3db": {
     "title": "Project Manager - Water/Wastewater",
@@ -1027,7 +925,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:14.976Z"
+    "updated_at": "2026-09-25T21:06:14.976Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Richmond-Project-Manager-WaterWastewater-VA-23173/1421013033/",
+    "last_seen": "2026-12-07"
   },
   "2056f3c7777e5cad": {
     "title": "Project Manager - Water/Wastewater",
@@ -1041,14 +942,20 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:21.434Z"
+    "updated_at": "2026-09-25T21:06:21.434Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Phoenix-Sr_-Project-Manager-WaterWastewater-AZ-85001/1438088333/",
+    "last_seen": "2026-12-07"
   },
   "65e49628b45ec441": {
     "title": "Project Manager - Water/Wastewater - Orlando",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:23.287Z"
+    "updated_at": "2026-09-25T21:06:23.287Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Orlando-Project-Manager-WaterWastewater-Orlando-FL-32801/1405256533/",
+    "last_seen": "2026-12-07"
   },
   "8fa44a92e336f94e": {
     "title": "Business Development Analyst",
@@ -1056,13 +963,6 @@
     "status": "dismissed",
     "first_seen": "2026-09-25",
     "updated_at": "2026-09-25T21:06:29.083Z"
-  },
-  "70dd08c97efe94cb": {
-    "title": "Kanin Energy is seeking a highly motivated Business Development Analyst to support early-stage pipeline growth. This role will work directly with the Manager of Business Development to identify, generate, and qualify high-quality project opportunities...",
-    "company": "Kanin Energy",
-    "status": "dismissed",
-    "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:55.702Z"
   },
   "b228a856f6f794ff": {
     "title": "Cyber Security Advisor-Architecture",
@@ -1076,7 +976,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:07:04.537Z"
+    "updated_at": "2026-09-25T21:07:04.537Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Las-Vegas-Project-Engineering-Manager-WaterWastewater-Las-Vegas-NV-89044/1428018933/",
+    "last_seen": "2026-12-07"
   },
   "2641960d5d9e10eb": {
     "title": "Associate Project Manager - LNG",
@@ -1084,13 +987,6 @@
     "status": "dismissed",
     "first_seen": "2026-09-25",
     "updated_at": "2026-09-25T21:07:10.913Z"
-  },
-  "43901fae88f44cd9": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:26:10.630Z"
   },
   "ac9aef890d278a9f": {
     "title": "BESS Services Project Manager",
@@ -1104,7 +1000,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:07:22.126Z"
+    "updated_at": "2026-09-25T21:07:22.126Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Overland-Park-Design-Build-Project-Director-KS-66062/1270888601/",
+    "last_seen": "2026-12-07"
   },
   "b91e6e9b774bb248": {
     "title": "Project Manager, Industrial Water",
@@ -1139,7 +1038,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:17:10.227Z"
+    "updated_at": "2026-09-25T21:17:10.227Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/San-Francisco-Construction-Manager-Practice-Lead-CA-94101/1440114633/",
+    "last_seen": "2026-12-07"
   },
   "489eee870bf4b1e4": {
     "title": "Project Manager Nuclear Services",
@@ -1153,7 +1055,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:17:13.431Z"
+    "updated_at": "2026-09-25T21:17:13.431Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Chicago-Project-Manager-Substation-and-Transmission-IL-60290/1395194333/",
+    "last_seen": "2026-12-07"
   },
   "60499c187c7e8fd8": {
     "title": "Project Manager - Water/Wastewater",
@@ -1211,13 +1116,6 @@
     "first_seen": "2026-09-26",
     "updated_at": "2026-09-26T13:15:30.721Z"
   },
-  "c30c08b3297f079e": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-26",
-    "updated_at": "2026-09-26T13:15:31.987Z"
-  },
   "606ef6e3ee1c2210": {
     "title": "Read More",
     "company": "SymphonyAI",
@@ -1245,13 +1143,6 @@
     "status": "applied",
     "first_seen": "2026-09-26",
     "updated_at": "2026-09-26T13:15:34.005Z"
-  },
-  "0869c0da70eae2de": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-26",
-    "updated_at": "2026-09-26T13:14:40.672Z"
   },
   "79bc30ab549fa4ee": {
     "title": "Leader, Human Resources - People, Strategy, and Partnerships",
@@ -1286,7 +1177,10 @@
     "company": "Cognite",
     "status": "applied",
     "first_seen": "2026-09-29",
-    "updated_at": "2026-09-30T20:56:26.293Z"
+    "updated_at": "2026-09-30T20:56:26.293Z",
+    "source": "cognite",
+    "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4908731101",
+    "last_seen": "2026-12-07"
   },
   "f06dc7d28bfa6734": {
     "title": "Calgary Police Service - Space Planning Leader",
@@ -1307,14 +1201,10 @@
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-09-29",
-    "updated_at": "2026-09-30T20:56:51.586Z"
-  },
-  "9ae032727ee4e4c4": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-09-29",
-    "updated_at": "2026-09-30T20:56:55.621Z"
+    "updated_at": "2026-09-30T20:56:51.586Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8248_crp/accounting-director",
+    "last_seen": "2026-12-07"
   },
   "33876e3c1409c1fe": {
     "title": "Leader, Systems and Data Assets",
@@ -1386,33 +1276,25 @@
     "first_seen": "2026-09-30",
     "updated_at": "2026-09-30T20:56:33.549Z"
   },
-  "19c347261b5d5db8": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-30",
-    "updated_at": "2026-09-30T20:56:49.191Z"
-  },
-  "acb79787edb9f191": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-09-30",
-    "updated_at": "2026-09-30T20:56:49.706Z"
-  },
   "e83de689d32c4ff7": {
     "title": "Associate Electrical Engineer - Substation",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-09-30",
-    "updated_at": "2026-09-30T20:56:56.473Z"
+    "updated_at": "2026-09-30T20:56:56.473Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Associate-Electrical-Engineer-Substation-ON/1442505633/",
+    "last_seen": "2026-12-07"
   },
   "93d1a749dfea1878": {
     "title": "Senior Process Engineer - Industrial Water/Wastewater",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T14:56:02.044Z"
+    "updated_at": "2026-10-02T14:56:02.044Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Senior-Process-Engineer-Industrial-WaterWastewater-ON/1443022933/",
+    "last_seen": "2026-12-07"
   },
   "4d74397e03e60ec9": {
     "title": "Staff Software Engineer - Developer Experience",
@@ -1427,13 +1309,6 @@
     "first_seen": "2026-10-01",
     "updated_at": "2026-10-02T15:43:01.068Z"
   },
-  "389b993db7858c49": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T14:56:09.352Z"
-  },
   "3009431025035da8": {
     "title": "Application Support Engineer, Customer Support",
     "company": "SymphonyAI",
@@ -1445,20 +1320,29 @@
     "title": "Project Manager - Underground Transmission",
     "company": "Black & Veatch",
     "status": "new",
-    "first_seen": "2026-10-01"
+    "first_seen": "2026-10-01",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Burlington-Project-Manager-Underground-Transmission-MA-01803/1292506401/",
+    "last_seen": "2026-12-07"
   },
   "456b02c92dd77d91": {
     "title": "Project Manager - Transmission",
     "company": "Black & Veatch",
     "status": "new",
-    "first_seen": "2026-10-01"
+    "first_seen": "2026-10-01",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Burlington-Project-Manager-Transmission-MA-01803/1292507701/",
+    "last_seen": "2026-12-07"
   },
   "ea6d0774e396319c": {
     "title": "Managing Consultant (Enterprise Data Architect)",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T14:56:18.271Z"
+    "updated_at": "2026-10-02T14:56:18.271Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/3053855_crp/managing-consultant-enterprise-data-architect",
+    "last_seen": "2026-12-07"
   },
   "da1707709f01d84f": {
     "title": "Managing Consultant (AI Governance)",
@@ -1472,20 +1356,6 @@
     "company": "Black & Veatch",
     "status": "new",
     "first_seen": "2026-10-01"
-  },
-  "ddc319af7f29234a": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T14:56:26.761Z"
-  },
-  "5ae25e19c1459bfb": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T14:56:32.280Z"
   },
   "8e38295279caab84": {
     "title": "Senior Salesforce Agentforce Developer",
@@ -1543,27 +1413,6 @@
     "first_seen": "2026-10-02",
     "updated_at": "2026-10-02T14:55:59.140Z"
   },
-  "b42b42b52c8249e7": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:07.768Z"
-  },
-  "6baeff9a6ff78b4c": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:08.414Z"
-  },
-  "3aef1f7c964ce19b": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:08.793Z"
-  },
   "593c874199369161": {
     "title": "Client Success Lead",
     "company": "SymphonyAI",
@@ -1576,21 +1425,20 @@
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:17.050Z"
-  },
-  "5170a126efa85c00": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:25.985Z"
+    "updated_at": "2026-10-02T14:56:17.050Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/3054321_crp/sr-lead-consultant-technical-program-manager",
+    "last_seen": "2026-12-07"
   },
   "1c3f49a98c3811cc": {
     "title": "Senior Registered Electrical Engineer - Nuclear Power",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-02",
-    "updated_at": "2026-10-02T14:56:33.606Z"
+    "updated_at": "2026-10-02T14:56:33.606Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Senior-Registered-Electrical-Engineer-Nuclear-Power-ON/1443515033/",
+    "last_seen": "2026-12-07"
   },
   "ccab9ef303900872": {
     "title": "Capital Grant Consultant",
@@ -1654,62 +1502,6 @@
     "first_seen": "2026-10-03",
     "updated_at": "2026-10-06T17:16:45.182Z"
   },
-  "fd795b937c763a12": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-03",
-    "updated_at": "2026-10-06T17:16:48.836Z"
-  },
-  "2aeba7ea6d4f1496": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-03",
-    "updated_at": "2026-10-06T17:16:49.429Z"
-  },
-  "60e1f1d405696d7d": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-03",
-    "updated_at": "2026-10-06T17:16:50.478Z"
-  },
-  "13c4d4d798a5b6d8": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-03",
-    "updated_at": "2026-10-06T17:16:53.975Z"
-  },
-  "b00b75ecc4a5f6f9": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-03",
-    "updated_at": "2026-10-06T17:16:55.022Z"
-  },
-  "eece9ba054fff47f": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-10-04",
-    "updated_at": "2026-10-06T17:16:20.382Z"
-  },
-  "051858cf3a44caaa": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-10-04",
-    "updated_at": "2026-10-06T17:16:21.670Z"
-  },
-  "a463299e470151d1": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-10-04",
-    "updated_at": "2026-10-06T17:16:22.057Z"
-  },
   "de64a6dcc95ed80b": {
     "title": "IT and Enterprise GTM Strategy, Director",
     "company": "Seeq",
@@ -1729,7 +1521,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-06",
-    "updated_at": "2026-10-06T17:16:25.038Z"
+    "updated_at": "2026-10-06T17:16:25.038Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Chattanooga-Project-Manager-APG-Services-TN-37401/1444519933/",
+    "last_seen": "2026-12-07"
   },
   "be9b752bac7989db": {
     "title": "Project Manager, Policy",
@@ -1785,13 +1580,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-07",
     "updated_at": "2026-10-08T14:50:19.584Z"
-  },
-  "f7c18ef66a98676d": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-07",
-    "updated_at": "2026-10-08T14:50:22.778Z"
   },
   "6859d0c5188b337c": {
     "title": "Infrastructure Invest Analyst",
@@ -1849,13 +1637,6 @@
     "first_seen": "2026-10-08",
     "updated_at": "2026-10-08T14:50:19.981Z"
   },
-  "9e0e5de4173c7ac7": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-08",
-    "updated_at": "2026-10-08T14:50:21.491Z"
-  },
   "4522c81ae87f337d": {
     "title": "Project Engineering Manager - Water/Wastewater",
     "company": "Black & Veatch",
@@ -1904,13 +1685,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-09",
     "updated_at": "2026-10-20T17:54:01.024Z"
-  },
-  "f5d1e75ff2fc21dc": {
-    "title": "Kanin Energy is seeking a sharp, motivated Analyst or Associate with a background in power generation related project finance, energy M&A/investment banking, or electricity market analysis to join our Calgary-based team. Reporting to the Manager, Corporate Development,...",
-    "company": "Kanin Energy",
-    "status": "dismissed",
-    "first_seen": "2026-10-09",
-    "updated_at": "2026-10-20T17:54:25.979Z"
   },
   "ae5eae84f1fb58a6": {
     "title": "Senior Field Engineer (Pre-Sales/Forward Deployed)",
@@ -2060,20 +1834,6 @@
     "first_seen": "2026-10-13",
     "updated_at": "2026-10-20T17:54:16.496Z"
   },
-  "3f7bda638bf85d34": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-13",
-    "updated_at": "2026-10-20T17:57:22.440Z"
-  },
-  "1015a5f440dbf037": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-13",
-    "updated_at": "2026-10-20T17:57:22.822Z"
-  },
   "c2ae37b7a48316f3": {
     "title": "Data Center Project Manager",
     "company": "Black & Veatch",
@@ -2100,7 +1860,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-13",
-    "updated_at": "2026-10-20T17:57:54.540Z"
+    "updated_at": "2026-10-20T17:57:54.540Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Program-Manager-ON/1265513601/",
+    "last_seen": "2026-12-07"
   },
   "e9e7b2d2c6976a0d": {
     "title": "West Execution Director, Water Solution",
@@ -2147,13 +1910,6 @@
     "company": "City of Calgary",
     "status": "new",
     "first_seen": "2026-10-14"
-  },
-  "1c3bdc3e7ff8d113": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-14",
-    "updated_at": "2026-10-20T17:57:21.280Z"
   },
   "940d8517483fb140": {
     "title": "Senior Vice President – Engineering (Retail CPG  / Grocery / Consumer Product) (H/F)",
@@ -2264,7 +2020,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-16",
-    "updated_at": "2026-10-20T17:54:28.078Z"
+    "updated_at": "2026-10-20T17:54:28.078Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Calgary-Staff-Reg-Engineer-Mechanical-Systems-AB/1448218133/",
+    "last_seen": "2026-12-07"
   },
   "32a4d976eab1b4e7": {
     "title": "UKG Project Analyst, Payroll",
@@ -2328,13 +2087,6 @@
     "first_seen": "2026-10-20",
     "updated_at": "2026-10-20T17:54:17.149Z"
   },
-  "5c31486d274a73db": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-20",
-    "updated_at": "2026-10-20T17:57:20.538Z"
-  },
   "55166b7775ec80a6": {
     "title": "Solution Leader, AI Enablement & Enterprise Transformation",
     "company": "Apex Systems",
@@ -2354,14 +2106,10 @@
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-10-20",
-    "updated_at": "2026-10-20T17:58:03.763Z"
-  },
-  "7651e76ff0048c74": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-20",
-    "updated_at": "2026-10-20T17:58:04.967Z"
+    "updated_at": "2026-10-20T17:58:03.763Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8279_crp/industry-proposal-strategist",
+    "last_seen": "2026-12-07"
   },
   "0cb6a8f6662fa9f1": {
     "title": "Leader, Strategy & Performance",
@@ -2382,7 +2130,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-10-21",
-    "updated_at": "2026-10-23T16:33:06.579Z"
+    "updated_at": "2026-10-23T16:33:06.579Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "eb66831581c8aa1c": {
     "title": "Calgary Police Service - Police Information Research Specialist",
@@ -2390,33 +2141,15 @@
     "status": "new",
     "first_seen": "2026-10-21"
   },
-  "75ae268a3e974b2a": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-10-21",
-    "updated_at": "2026-10-23T16:34:03.156Z"
-  },
-  "299cf65d32f85312": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-21",
-    "updated_at": "2026-10-23T16:34:14.296Z"
-  },
-  "e90c895b8c4693d6": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-10-21",
-    "updated_at": "2026-10-23T16:34:19.927Z"
-  },
   "dac7cb41e3f25aaf": {
     "title": "Associate Project Manager - Distribution",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-21",
-    "updated_at": "2026-10-23T16:34:23.526Z"
+    "updated_at": "2026-10-23T16:34:23.526Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Ann-Arbor-Associate-Project-Manager-Distribution-MI-48103/1423579433/",
+    "last_seen": "2026-12-07"
   },
   "bf000bb98643f6d5": {
     "title": "AI Solution Architect",
@@ -2459,13 +2192,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-22",
     "updated_at": "2026-10-23T16:34:09.762Z"
-  },
-  "129df4cc607b61ad": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-22",
-    "updated_at": "2026-10-23T16:34:12.434Z"
   },
   "04a5b1f6c020e8c0": {
     "title": "SCM Support & Hypercare Consultant",
@@ -2521,7 +2247,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-10-23",
-    "updated_at": "2026-10-28T15:32:58.629Z"
+    "updated_at": "2026-10-28T15:32:58.629Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1450472833/",
+    "last_seen": "2026-12-07"
   },
   "0eea711f355822a2": {
     "title": "Leader, Quality Control",
@@ -2536,20 +2265,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-24",
     "updated_at": "2026-10-28T15:32:44.527Z"
-  },
-  "26161ebeb93d389f": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-24",
-    "updated_at": "2026-10-28T15:32:57.036Z"
-  },
-  "1309a92fd4a9960c": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-24",
-    "updated_at": "2026-10-28T15:32:57.450Z"
   },
   "1566f784324f50f3": {
     "title": "Lead Backend Engineer",
@@ -2585,27 +2300,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-27",
     "updated_at": "2026-10-28T15:32:53.501Z"
-  },
-  "c93f5e9f20c76657": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-27",
-    "updated_at": "2026-10-28T15:32:55.511Z"
-  },
-  "c6312c41c639a11f": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-27",
-    "updated_at": "2026-10-28T15:32:56.312Z"
-  },
-  "f243901fe5e3dad3": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-27",
-    "updated_at": "2026-10-28T15:32:56.590Z"
   },
   "6a26f994f731977f": {
     "title": "Data Scientist",
@@ -2661,7 +2355,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:48.966Z"
+    "updated_at": "2026-10-29T15:07:48.966Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "3cc1ccf62efc8c69": {
     "title": "Functional Consultant , Fintech SaaS",
@@ -2684,47 +2381,12 @@
     "first_seen": "2026-10-28",
     "updated_at": "2026-10-29T15:07:52.234Z"
   },
-  "cb2bfed4a80add40": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:53.626Z"
-  },
   "e217205ee8e87618": {
     "title": "Read More",
     "company": "SymphonyAI",
     "status": "applied",
     "first_seen": "2026-10-28",
     "updated_at": "2026-10-29T15:07:54.504Z"
-  },
-  "5290433540050898": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:54.995Z"
-  },
-  "3bdf681b75e34b66": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:55.460Z"
-  },
-  "1ab83803e2c08d72": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:55.951Z"
-  },
-  "4beb03f93ac5fa6f": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-28",
-    "updated_at": "2026-10-29T15:07:56.948Z"
   },
   "37fdeadb4ced4953": {
     "title": "Project Manager - Advanced Power Solutions",
@@ -2782,13 +2444,6 @@
     "first_seen": "2026-10-29",
     "updated_at": "2026-10-30T15:06:29.954Z"
   },
-  "f2f6a01f693284dd": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-29",
-    "updated_at": "2026-10-30T15:06:31.174Z"
-  },
   "1084c1b0ca5981f4": {
     "title": "Technical Support Principal Engineer",
     "company": "AVEVA",
@@ -2816,13 +2471,6 @@
     "status": "dismissed",
     "first_seen": "2026-10-29",
     "updated_at": "2026-10-30T15:06:37.400Z"
-  },
-  "c1cdd4d73d8f90f7": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-10-29",
-    "updated_at": "2026-10-30T15:06:40.533Z"
   },
   "fce789abbd96c984": {
     "title": "Senior Experience Designer - Canada / US, RemoteSan Francisco, CA, US + 5 moreRemotePosted 2 days ago",
@@ -2912,27 +2560,6 @@
     "first_seen": "2026-10-30",
     "updated_at": "2026-11-04T15:25:15.460Z"
   },
-  "d15dd91515e583ee": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-30",
-    "updated_at": "2026-11-04T15:25:18.494Z"
-  },
-  "e8543bb20f04b853": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-30",
-    "updated_at": "2026-11-04T15:25:18.865Z"
-  },
-  "2b2a3454f300720e": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-10-30",
-    "updated_at": "2026-11-04T15:25:19.410Z"
-  },
   "e8faf59e79d2bc24": {
     "title": "Director, Supply Chain Solutions & Functional Consulting",
     "company": "SymphonyAI",
@@ -3021,34 +2648,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-11-02",
-    "updated_at": "2026-11-04T15:25:16.792Z"
-  },
-  "3adf250efe8f3c40": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-02",
-    "updated_at": "2026-11-04T15:25:17.659Z"
-  },
-  "1f20cafdec216fad": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-02",
-    "updated_at": "2026-11-04T15:25:18.021Z"
-  },
-  "2d83bb72e81d902c": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-02",
-    "updated_at": "2026-11-04T15:25:18.282Z"
-  },
-  "3f6c0e16bfe4f250": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-02"
+    "updated_at": "2026-11-04T15:25:16.792Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Project-Manager%2C-APG-EPC-LA/1453569833/",
+    "last_seen": "2026-12-07"
   },
   "43c846fee4410762": {
     "title": "Technical Consultant",
@@ -3126,13 +2729,6 @@
     "first_seen": "2026-11-04",
     "updated_at": "2026-11-06T20:58:06.711Z"
   },
-  "e1a5e3e28f846529": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-04",
-    "updated_at": "2026-11-06T20:58:22.509Z"
-  },
   "c04b23cf52767545": {
     "title": "Senior Substation Project Manager",
     "company": "Black & Veatch",
@@ -3195,40 +2791,12 @@
     "first_seen": "2026-11-05",
     "updated_at": "2026-11-06T20:58:05.686Z"
   },
-  "9ed401857be731b7": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:15.551Z"
-  },
-  "16486d6e8f725237": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:15.931Z"
-  },
-  "c4096f8d7633506d": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:22.027Z"
-  },
   "daaede479703ce75": {
     "title": "Project Director- Retail SaaS",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-11-05",
     "updated_at": "2026-11-06T20:58:25.772Z"
-  },
-  "bebdb96d395a035d": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:25.178Z"
   },
   "5c5f57be963fada7": {
     "title": "APG EPC Project Manager",
@@ -3244,26 +2812,15 @@
     "first_seen": "2026-11-05",
     "updated_at": "2026-11-06T20:58:28.050Z"
   },
-  "07c12b50128baa51": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:30.551Z"
-  },
   "dcc05fdb27df0f6e": {
     "title": "Salesforce Enterprise Architect - Managing Consultant",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:32.305Z"
-  },
-  "6d3809a43d12a5e6": {
-    "title": "Virginia Beach",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-05",
-    "updated_at": "2026-11-06T20:58:35.060Z"
+    "updated_at": "2026-11-06T20:58:32.305Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/3058406_crp/salesforce-enterprise-architect---managing-consultant",
+    "last_seen": "2026-12-07"
   },
   "d669929a8529c6a2": {
     "title": "Team Lead, Recreation Programs",
@@ -3319,14 +2876,10 @@
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-11-06",
-    "updated_at": "2026-11-06T20:58:16.379Z"
-  },
-  "d162ee5cc39ab9b9": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-06",
-    "updated_at": "2026-11-06T20:58:21.446Z"
+    "updated_at": "2026-11-06T20:58:16.379Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Las-Vegas-Project-Manager-WaterWastewater-1-NV-89044/1454932633/",
+    "last_seen": "2026-12-07"
   },
   "a90bb6dacbbee614": {
     "title": "Corporate Finance Leader Process - AMENDMENT",
@@ -3377,26 +2930,15 @@
     "first_seen": "2026-11-09",
     "updated_at": "2026-11-10T13:00:06.632Z"
   },
-  "9b271cc3e199a646": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-09",
-    "updated_at": "2026-11-10T13:00:10.295Z"
-  },
   "8868dfe06ccf3fb8": {
     "title": "Salesforce Forward Deployed Engineer",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-11-09",
-    "updated_at": "2026-11-10T13:00:10.655Z"
-  },
-  "bb4167dc6fb275e9": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-09",
-    "updated_at": "2026-11-10T13:00:11.901Z"
+    "updated_at": "2026-11-10T13:00:10.655Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/3058795_crp/salesforce-forward-deployed-engineer",
+    "last_seen": "2026-12-07"
   },
   "ab2aa48aa933cf17": {
     "title": "Web & Digital Project Manager",
@@ -3462,7 +3004,10 @@
     "company": "Seeq",
     "status": "dismissed",
     "first_seen": "2026-11-11",
-    "updated_at": "2026-11-17T15:58:44.572Z"
+    "updated_at": "2026-11-17T15:58:44.572Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/3462CB4990/",
+    "last_seen": "2026-12-07"
   },
   "78f50367f18d094d": {
     "title": "Industry Marketing Manager, Batch Industries",
@@ -3476,7 +3021,10 @@
     "company": "Seeq",
     "status": "dismissed",
     "first_seen": "2026-11-11",
-    "updated_at": "2026-11-17T15:58:46.040Z"
+    "updated_at": "2026-11-17T15:58:46.040Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/42A50311BA/",
+    "last_seen": "2026-12-07"
   },
   "91ea7c5cd8333ccf": {
     "title": "Calgary Police Service - Management Systems Analyst",
@@ -3484,30 +3032,6 @@
     "status": "dismissed",
     "first_seen": "2026-11-11",
     "updated_at": "2026-11-17T16:00:33.751Z"
-  },
-  "01ed495abfdbda47": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-11"
-  },
-  "caac060e838374ff": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-11"
-  },
-  "c4bd9007e03effed": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-11"
-  },
-  "77bd0d96bd32e783": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-11"
   },
   "a2c1a83f6e5f0363": {
     "title": "Account Executive",
@@ -3553,32 +3077,6 @@
     "status": "dismissed",
     "first_seen": "2026-11-12",
     "updated_at": "2026-11-17T16:00:43.695Z"
-  },
-  "68a0508b4384dc7c": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-12",
-    "updated_at": "2026-11-17T16:01:38.306Z"
-  },
-  "9dfc4f1d1591f3c2": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-12",
-    "updated_at": "2026-11-17T16:01:38.884Z"
-  },
-  "23176ea9ece46277": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-12"
-  },
-  "d4e4e8d7178bb33e": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-11-12"
   },
   "f6e4a45b86668c6d": {
     "title": "Technical Consultant",
@@ -3631,56 +3129,50 @@
     "company": "Seeq",
     "status": "dismissed",
     "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T15:58:32.369Z"
+    "updated_at": "2026-11-17T15:58:32.369Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/5460E4C205/",
+    "last_seen": "2026-12-07"
   },
   "ba9a28d10c7b47e0": {
     "title": "Senior Solutions Consultant - Mining & Metals",
     "company": "Seeq",
     "status": "applied",
     "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T22:18:05.049Z"
+    "updated_at": "2026-11-17T22:18:05.049Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/B110DCEF43/",
+    "last_seen": "2026-12-07"
   },
   "44a54e4394c99e63": {
     "title": "Senior Solutions Consultant - Oil & Gas",
     "company": "Seeq",
     "status": "applied",
     "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T22:18:05.773Z"
-  },
-  "adb4986111fcc431": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T16:01:37.642Z"
+    "updated_at": "2026-11-17T22:18:05.773Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/624754BDC9/",
+    "last_seen": "2026-12-07"
   },
   "5808bd2e040afc80": {
     "title": "Go-To-Market Enablement Specialist",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T16:01:40.827Z"
-  },
-  "509d9fee423eba71": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T16:01:46.064Z"
+    "updated_at": "2026-11-17T16:01:40.827Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8322_crp/go-to-market-enablement-specialist",
+    "last_seen": "2026-12-07"
   },
   "e08112909ace1e07": {
     "title": "Brand Designer",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T16:01:47.089Z"
-  },
-  "b27cc85fb6efec20": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-13",
-    "updated_at": "2026-11-17T16:01:48.933Z"
+    "updated_at": "2026-11-17T16:01:47.089Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8323_crp/brand-designer",
+    "last_seen": "2026-12-07"
   },
   "4d9a87bfef1a5136": {
     "title": "Partnership Specialist",
@@ -3703,34 +3195,6 @@
     "first_seen": "2026-11-14",
     "updated_at": "2026-11-17T15:58:35.200Z"
   },
-  "fc37938317a59a4e": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-14",
-    "updated_at": "2026-11-17T16:01:37.121Z"
-  },
-  "cb3d159319216625": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-15",
-    "updated_at": "2026-11-17T19:44:11.396Z"
-  },
-  "b9490e9244ec8cdc": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-15",
-    "updated_at": "2026-11-17T16:01:28.984Z"
-  },
-  "17b08accae616665": {
-    "title": "👉 Apply",
-    "company": "Climate Tech List",
-    "status": "dismissed",
-    "first_seen": "2026-11-15",
-    "updated_at": "2026-11-17T16:01:31.702Z"
-  },
   "c9cadae25646fd1a": {
     "title": "SDET Lead",
     "company": "SymphonyAI",
@@ -3743,7 +3207,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T15:58:13.415Z"
+    "updated_at": "2026-11-17T15:58:13.415Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "7f3267b97c9a30fa": {
     "title": "Lead Backend Engineer",
@@ -3772,41 +3239,6 @@
     "status": "dismissed",
     "first_seen": "2026-11-16",
     "updated_at": "2026-11-17T16:00:42.803Z"
-  },
-  "f40911055e52129b": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T16:01:33.506Z"
-  },
-  "4ef0f7939e8455c0": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T16:01:34.294Z"
-  },
-  "93616b92f97bdd5a": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T16:01:35.100Z"
-  },
-  "41e3b70d2d88835d": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T16:01:35.670Z"
-  },
-  "98cff7d7a637e44f": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-16",
-    "updated_at": "2026-11-17T16:01:36.429Z"
   },
   "8218a9ab429b1f47": {
     "title": "Senior DevOps - SRE Automation Engineer",
@@ -3841,20 +3273,6 @@
     "status": "dismissed",
     "first_seen": "2026-11-17",
     "updated_at": "2026-11-20T14:40:29.853Z"
-  },
-  "b442bbb78582c378": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-17",
-    "updated_at": "2026-11-20T14:41:21.575Z"
-  },
-  "7f55313ba3d352da": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-17",
-    "updated_at": "2026-11-20T14:41:21.965Z"
   },
   "ec33d3d165a0bcf6": {
     "title": "Director, Supply Chain Solutions & Functional Consulting",
@@ -3911,13 +3329,6 @@
     "first_seen": "2026-11-18",
     "updated_at": "2026-11-20T14:40:51.761Z"
   },
-  "5bedb31a4e59b4b3": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-18",
-    "updated_at": "2026-11-20T14:41:21.156Z"
-  },
   "85b6a9b583c670a1": {
     "title": "Project Engineering Manager (REG) - Industrial Water - Toronto",
     "company": "Black & Veatch",
@@ -3937,14 +3348,20 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-19",
-    "updated_at": "2026-11-20T14:39:53.723Z"
+    "updated_at": "2026-11-20T14:39:53.723Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "4d81137ec9d80eb9": {
     "title": "Project Engineering Manager (REG) - Industrial Water - Toronto",
     "company": "Black & Veatch",
     "status": "dismissed",
     "first_seen": "2026-11-19",
-    "updated_at": "2026-11-20T14:43:42.538Z"
+    "updated_at": "2026-11-20T14:43:42.538Z",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Project-Engineering-Manager-%28REG%29-Industrial-Water-Toronto-ON/1458992033/",
+    "last_seen": "2026-12-07"
   },
   "b5dff2594d8705a0": {
     "title": "Auxiliary Fleet Coordinator",
@@ -3959,13 +3376,6 @@
     "status": "dismissed",
     "first_seen": "2026-11-20",
     "updated_at": "2026-11-23T15:20:54.623Z"
-  },
-  "a53323059d24eab1": {
-    "title": "Read More",
-    "company": "SymphonyAI",
-    "status": "dismissed",
-    "first_seen": "2026-11-20",
-    "updated_at": "2026-11-23T15:20:56.751Z"
   },
   "6b8ad4e925f547ee": {
     "title": "Distribution Project Manager",
@@ -4006,7 +3416,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-24",
-    "updated_at": "2026-11-28T13:11:48.816Z"
+    "updated_at": "2026-11-28T13:11:48.816Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "ca013c445b459621": {
     "title": "IT Application Analyst",
@@ -4027,7 +3440,10 @@
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-24",
-    "updated_at": "2026-11-28T13:12:00.735Z"
+    "updated_at": "2026-11-28T13:12:00.735Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "b14813ca903b8111": {
     "title": "Financial Recovery Specialist",
@@ -4041,41 +3457,517 @@
     "company": "Seeq",
     "status": "dismissed",
     "first_seen": "2026-11-25",
-    "updated_at": "2026-11-28T13:11:53.690Z"
+    "updated_at": "2026-11-28T13:11:53.690Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/3AD75A3E94/",
+    "last_seen": "2026-12-07"
   },
   "7c058bac5fe302cf": {
     "title": "Senior Backend Software Engineer - AI",
     "company": "Seeq",
     "status": "dismissed",
     "first_seen": "2026-11-25",
-    "updated_at": "2026-11-28T13:11:54.598Z"
+    "updated_at": "2026-11-28T13:11:54.598Z",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/8C0B203D8E/",
+    "last_seen": "2026-12-07"
   },
   "bda6a38d493b6a85": {
     "title": "Alliance Solutions Sales Executive - Salesforce",
     "company": "Apex Systems",
     "status": "dismissed",
     "first_seen": "2026-11-25",
-    "updated_at": "2026-11-28T13:12:01.662Z"
-  },
-  "f51eb4cb5f640f06": {
-    "title": "Glen Allen",
-    "company": "Apex Systems",
-    "status": "dismissed",
-    "first_seen": "2026-11-25",
-    "updated_at": "2026-11-28T13:12:05.971Z"
+    "updated_at": "2026-11-28T13:12:01.662Z",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8342_crp/alliance-solutions-sales-executive---salesforce",
+    "last_seen": "2026-12-07"
   },
   "a9e0b0b388bcab17": {
     "title": "Calgary Police Service - Payroll Analyst",
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-26",
-    "updated_at": "2026-11-28T13:11:57.246Z"
+    "updated_at": "2026-11-28T13:11:57.246Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
   },
   "ac3c786198b63964": {
     "title": "Training Officer",
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-26",
-    "updated_at": "2026-11-28T13:11:57.786Z"
+    "updated_at": "2026-11-28T13:11:57.786Z",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "81a55774d4c52bd8": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Solutions Engineer, Public Sector California Full-time · Hybrid, Remote",
+    "company": "Flowmingo",
+    "source": "flowmingo",
+    "url": "https://talent.flowmingo.ai/jobs/c2VuaW9yLXNvbHV0aW9ucy1lbmdpbmVlci1wdWJsaWMtc2VjdG9y",
+    "last_seen": "2026-12-07"
+  },
+  "49879bf840a2bed6": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "System Performance Engineer - Staff/Principal",
+    "company": "Seeq",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/7A6CEE096F/",
+    "last_seen": "2026-12-07"
+  },
+  "481f2e4d9aff8e9d": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Project Manager - Water/Wastewater",
+    "company": "Black & Veatch",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Kansas-City-Senior-Project-Manager-WaterWastewater-MO-64101/1461959233/",
+    "last_seen": "2026-12-07"
+  },
+  "1214bd64d21b4bd1": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Hexagon SmartPlant 3D (S3D) Lead Administrator",
+    "company": "Black & Veatch",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Calgary-Hexagon-SmartPlant-3D-%28S3D%29-Lead-Administrator-AB/1463215933/",
+    "last_seen": "2026-12-07"
+  },
+  "1efb8e75764bf887": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Plant Operator Trainee, Wastewater Treatment Plant",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "061f493c9c35e2af": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Platform Software Engineer - Staff/Principal",
+    "company": "Seeq",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/A17AA09FC1/",
+    "last_seen": "2026-12-07"
+  },
+  "5fd705fd01bc3881": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "(Referral Eligible) Senior Operator, Wastewater Collection",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "aefaf6c732483b5f": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Facility Planner",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "6ad9bd6fe300194a": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "(Referral Eligible) Senior Operator, Drinking Water Distribution",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "6956ac3bd5511c42": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Manager, Asset Management Delivery",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "a664b24b562d8527": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Machine Learning & AI Engineer Mumbai Full-time · On-site",
+    "company": "Flowmingo",
+    "source": "flowmingo",
+    "url": "https://talent.flowmingo.ai/jobs/bWFjaGluZS1sZWFybmluZy1haS1lbmdpbmVlci03MThtbm0",
+    "last_seen": "2026-12-07"
+  },
+  "0102cdd4d8a833b4": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Product Manager",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3624?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "f1d33c3d6698fbed": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Product Manager",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3624/job",
+    "last_seen": "2026-12-07"
+  },
+  "9ca92c9baec1edbe": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior AI Solutions Consultant – Financial Crime",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3181?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "3caf9616d9465b9c": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior AI Solutions Consultant – Financial Crime",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3181/job",
+    "last_seen": "2026-12-07"
+  },
+  "158df048f1343629": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Business Improvement Strategist",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "8f9a5721dc4bcc6a": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Manager, Customer Insights ( Onsite-Portland Oregon)",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3072?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "e4f567e249ee34f5": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Manager, Customer Insights ( Onsite-Portland Oregon)",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3072/job",
+    "last_seen": "2026-12-07"
+  },
+  "efc8cda12e83cf3e": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Information Management Advisor",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "2b5b4d6650c9a193": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Software Engineer, Backend Maharashtra Full-time · On-site",
+    "company": "Flowmingo",
+    "source": "flowmingo",
+    "url": "https://talent.flowmingo.ai/jobs/c29mdHdhcmUtZW5naW5lZXItYmFja2VuZA",
+    "last_seen": "2026-12-07"
+  },
+  "28c75fccab889874": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Forward Deployment Engineer",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3464?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "8b98233178384bc9": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Forward Deployment Engineer",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3464/job",
+    "last_seen": "2026-12-07"
+  },
+  "727965a61324383a": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Manager, Customer Insights-Onsite- Phoenix",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3077?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "d0fad01b060648f3": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Manager, Customer Insights-Onsite- Phoenix",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3077/job",
+    "last_seen": "2026-12-07"
+  },
+  "2ebbbad1d3174b46": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Business Strategist",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "6ca36d9d245154e0": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Find your next adventure",
+    "company": "Cognite",
+    "source": "cognite",
+    "url": "https://job-boards.eu.greenhouse.io/cognite",
+    "last_seen": "2026-12-07"
+  },
+  "70dfcbf93daa50db": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Executive IT Support Specialist",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3690?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "2620a26ce86a4c61": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Executive IT Support Specialist",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3690/job",
+    "last_seen": "2026-12-07"
+  },
+  "782718712b1f9654": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Labour Relations Lawyer",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "66d882a79f1839c5": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Calgary Police Service - Director, Facilities Management and Security Services",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "b9c42be37b5ca1cd": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Forward Deployed Engineer",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3323?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "ab30f0f733e4424a": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Forward Deployed Engineer",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3323/job",
+    "last_seen": "2026-12-07"
+  },
+  "0f6d3af9b4ff2fe2": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Journeyperson 1 Heavy Equipment Technician AMENDMENT",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "1f53a200d8b229d6": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical Consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3285?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "e15680808cdd0f3e": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical Consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3285/job",
+    "last_seen": "2026-12-07"
+  },
+  "ccdd578083208386": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3219?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "7919420c969422a0": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3219/job",
+    "last_seen": "2026-12-07"
+  },
+  "684c75b09a34d355": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical Consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3216?lang=en-us",
+    "last_seen": "2026-12-07"
+  },
+  "27913bd5dc76f17e": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technical Consultant",
+    "company": "SymphonyAI",
+    "source": "symphonyai",
+    "url": "https://globalcareers-symphonyai.icims.com/jobs/3216/job",
+    "last_seen": "2026-12-07"
+  },
+  "60c9bf073d765de7": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "System Performance Engineer - Staff/Principal",
+    "company": "Seeq",
+    "source": "seeq",
+    "url": "https://apply.workable.com/seeq/j/0778ACFC73/",
+    "last_seen": "2026-12-07"
+  },
+  "1db22a849ad75d02": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Software Architect: AEC Platform Data",
+    "company": "Autodesk",
+    "source": "autodesk",
+    "url": "https://jobs.autodesk.com/careers?start=0&location=calgary&pid=1443152973457&sort_by=distance&filter_distance=160&filter_include_remote=1&filter_include_relocation=0",
+    "last_seen": "2026-12-07"
+  },
+  "6e98bf5a639b7920": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Technology Executive - Life Sciences, Manufacturing",
+    "company": "Apex Systems",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8345_crp/technology-executive---life-sciences-manufacturing",
+    "last_seen": "2026-12-07"
+  },
+  "320daf27982fa254": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Neighbourhood Partnership Coordinator",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "d02628b30c7173c4": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Office Administrator",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "a231ac4f75469237": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Support Specialist, Enterprise",
+    "company": "Apex Systems",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8352_crp/support-specialist-enterprise",
+    "last_seen": "2026-12-07"
+  },
+  "a31d920a2d720e2d": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Delivery, Senior Consultant",
+    "company": "Apex Systems",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/8349_crp/delivery-senior-consultant",
+    "last_seen": "2026-12-07"
+  },
+  "e379d8615384c68e": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Safety Advisor - AMENDMENT",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "fe293f2b3ab704eb": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Security Systems Technician",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "88b72e2d494b9240": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Administrative Assistant - AMENDMENT",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "e782386d23e53de5": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Calgary Police Service - Legal Counsel",
+    "company": "City of Calgary",
+    "source": "city_of_calgary",
+    "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
+    "last_seen": "2026-12-07"
+  },
+  "42d1342022f56632": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Solutions Sales Executive, Infor Healthcare",
+    "company": "Apex Systems",
+    "source": "apex_systems",
+    "url": "https://www.apexsystems.com/job/3061236_crp/senior-solutions-sales-executive-infor-healthcare",
+    "last_seen": "2026-12-07"
+  },
+  "a5749fdaa6227534": {
+    "status": "new",
+    "first_seen": "2026-12-07",
+    "title": "Senior Construction Manager - Tunnels - Toronto",
+    "company": "Black & Veatch",
+    "source": "black_veatch",
+    "url": "https://careers.bv.com/job/Markham-Senior-Construction-Manager-Tunnels-Toronto-ON/1462709533/",
+    "last_seen": "2026-12-07"
   }
 }
