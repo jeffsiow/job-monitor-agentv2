@@ -1,0 +1,98 @@
+# Everything that is personal to you and tunable lives in this file, sources.yaml and
+# experience_library.md. Every key is optional; anything you leave out uses the built-in default
+# (see job_matcher/config.py).
+
+location:
+  # Text that means "fine for me" (whole-word, case-insensitive).
+  match: [calgary, alberta, remote, work from home, telecommute, distributed]
+  # Country-only text is a weak signal.
+  weak: [canada]
+  # Places you do NOT want. A posting naming one (in its location OR its title) is treated as a mismatch.
+  # Seeded from jobs you dismissed; add or remove freely.
+  reject:
+    - toronto
+    - mississauga
+    - vancouver
+    - montreal
+    - ottawa
+    - winnipeg
+    - halifax
+    - houston
+    - dallas
+    - austin
+    - denver
+    - boston
+    - chicago
+    - atlanta
+    - seattle
+    - orlando
+    - las vegas
+    - utah
+    - new york
+    - san francisco
+    - los angeles
+    - glen allen
+    - virginia beach
+  # "Remote" limited to these regions does not count unless "Canada"/"Alberta"/etc. also appears.
+  remote_excluded_regions: [united states, usa, u.s., us only, emea, apac, europe, uk, india, latam]
+  # Multiplier on the final score.
+  factors: {match: 1.0, weak: 0.95, unknown: 0.9, mismatch: 0.4}
+
+titles:
+  # Whole-word phrases. Boost-only titles get 1.0, avoid-only 0.0, anything else 0.5.
+  boost:
+    - project manager
+    - program manager
+    - project engineer
+    - project director
+    - engineering manager
+    - operations manager
+    - customer success
+    - solutions consultant
+    - solutions engineer
+    - analytics engineer
+    - engagement manager
+    - supervisor
+  # Seeded from jobs you dismissed. None of the jobs you marked interested/applied contain these.
+  avoid:
+    - intern
+    - internship
+    - software engineer
+    - developer
+    - account executive
+    - sales executive
+    - counsel
+    - accountant
+    - recruiter
+    - technician
+    - journeyperson
+    - peace officer
+
+# Relative weights of the three scored parts (location is a multiplier, see above).
+weights: {semantic: 0.5, title: 0.25, feedback: 0.25}
+
+semantic:
+  backend: auto                    # auto | fastembed | lexical  (auto = fastembed, falling back to lexical)
+  model: BAAI/bge-small-en-v1.5
+  top_k: 3
+
+feedback:
+  k: 3
+  min_positive: 3                  # needs at least this many interested/applied jobs before feedback kicks in
+  min_negative: 3
+
+enrichment:                        # fetching job descriptions so scoring sees more than a title
+  enabled: true
+  max_fetches: 120
+  workers: 8
+  timeout_seconds: 15
+  deadline_seconds: 150
+  max_chars: 2500
+
+reports:
+  keep: 14                         # dated reports/report-*.html to keep (docs/index.html is always the latest)
+
+dashboard:
+  title: "Job Matching Dashboard \u2014 {today}"
+  github_repo: "jeffsiow/job-monitor-agentv2"   # pre-fills the Sync box; blank = use $GITHUB_REPOSITORY
+  data_branch: data                           # Sync Now writes jobs_cache.json on this branch
