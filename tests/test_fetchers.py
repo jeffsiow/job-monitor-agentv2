@@ -33,7 +33,24 @@ class Workday(unittest.TestCase):
     def test_stops_on_empty_page_and_on_http_error(self):
         session = FakeSession(routes={"/jobs": lambda kw: FakeResponse(workday_page(0, 3) if kw["json"]["offset"] == 0 else {"jobPostings": []})})
         self.assertEqual(len(fetch_workday(self.CFG, session=session)), 3)
-        self.assertEqual(fetch_workday(self.CFG, session=FakeSession(default=FakeResponse(status=500))), [])
+        with self.assertRaises(RuntimeError):  # a failed first page is a failure, not "0 postings"
+            fetch_workday(self.CFG, session=FakeSession(default=FakeResponse(status=500)))
+
+    def test_429_is_retried_then_succeeds(self):
+        from unittest import mock
+        answers = [FakeResponse(status=429), FakeResponse(status=429), FakeResponse(workday_page(0, 2, total=2))]
+        session = FakeSession(routes={"/jobs": lambda kw: answers.pop(0)})
+        with mock.patch("job_matcher.fetchers.base.time.sleep") as sleep:
+            jobs = fetch_workday(self.CFG, session=session)
+        self.assertEqual(len(jobs), 2)
+        self.assertEqual(sleep.call_count, 2)
+
+    def test_persistent_429_surfaces_as_failure(self):
+        from unittest import mock
+        with mock.patch("job_matcher.fetchers.base.time.sleep"):
+            jobs, err = fetch_source_with(self.CFG, FakeSession(default=FakeResponse(status=429)))
+        self.assertEqual(jobs, [])
+        self.assertIn("429", err)
 
     def test_max_postings_cap(self):
         session = FakeSession(routes={"/jobs": lambda kw: FakeResponse(workday_page(kw["json"]["offset"], 20, total=1000))})
@@ -71,6 +88,14 @@ class SimpleBoards(unittest.TestCase):
         self.assertIn("no handler", fetch_source({"name": "x", "type": "nope"})[1])
 
 
+def fetch_source_with(cfg, session):
+    """fetch_source's error isolation, but with an injected fake session."""
+    try:
+        return fetch_workday(cfg, session=session), None
+    except Exception as e:  # noqa: BLE001
+        return [], type(e).__name__ + ": " + str(e)
+
+
 class WordPress(unittest.TestCase):
     HTML = """<h2>Current openings</h2>
       <h3>Project Manager</h3><p>Kanin Energy is seeking an experienced Project Manager to lead projects.</p><p>You will manage teams.</p>
@@ -91,6 +116,47 @@ class WordPress(unittest.TestCase):
         self.assertFalse(jobs[0]["url_is_unique"])
         from job_matcher.textutil import make_job_id
         self.assertEqual(jobs[0]["id"], make_job_id("kanin_energy", "Project Manager", "https://kaninenergy.com/careers/", "Kanin Energy"))
+
+    CARDS = """<div class="e-con"><h3>Project Manager</h3><p>Lead geothermal projects.</p>
+        <a href="/project-manager-2/">View job description</a></div>
+      <div class="e-con"><h3>Business Development Analyst</h3><p>Pipeline growth.</p>
+        <a href="https://kaninenergy.com/business-development-analyst/">View job description</a></div>
+      <div class="e-con"><h3>Business Development Analyst</h3><a href="/business-development-analyst/">View job description</a></div>
+      <a href="https://example.org/x">View job description</a>"""
+
+    def test_falls_back_to_page_html_when_rest_api_is_not_json(self):
+        class NotJson(FakeResponse):
+            def json(self):
+                raise ValueError("Expecting value")
+        session = FakeSession(routes={"/wp-json/": NotJson(text="<html>blocked</html>")},
+                              default=FakeResponse(text=self.CARDS))
+        jobs = fetch_wordpress_json({"name": "kanin_energy", "company": "Kanin Energy", "base_url": "https://kaninenergy.com", "location_text": "Calgary"}, session=session)
+        self.assertEqual([j["title"] for j in jobs], ["Project Manager", "Business Development Analyst"])
+        self.assertEqual(jobs[0]["url"], "https://kaninenergy.com/project-manager-2/")
+        self.assertIn("geothermal", jobs[0]["description"])
+
+    def test_page_http_error_is_a_failure(self):
+        class NotJson(FakeResponse):
+            def json(self):
+                raise ValueError("x")
+        session = FakeSession(routes={"/wp-json/": NotJson()}, default=FakeResponse(status=403))
+        with self.assertRaises(RuntimeError):
+            fetch_wordpress_json({"name": "k", "base_url": "https://kaninenergy.com"}, session=session)
+
+
+class SourceCleanup(unittest.TestCase):
+    def test_icims_double_links_collapse(self):
+        from job_matcher.fetchers import dedupe_within_source
+        mk = lambda url: {"source": "s", "title": "Senior Manager", "url": url}
+        jobs = dedupe_within_source([mk("https://x.icims.com/jobs/3072?lang=en-us"), mk("https://x.icims.com/jobs/3072/job"),
+                                     {"source": "s", "title": "Other", "url": "https://x.icims.com/jobs/3073/job"}])
+        self.assertEqual(len(jobs), 2)
+
+    def test_landing_page_slogans_are_not_titles(self):
+        from job_matcher.textutil import is_plausible_title
+        for t in ("Find your next adventure", "Join our team", "Discover careers at Cognite"):
+            self.assertFalse(is_plausible_title(t, strict=True), t)
+        self.assertTrue(is_plausible_title("Business Development Director", strict=True))
 
 
 if __name__ == "__main__":

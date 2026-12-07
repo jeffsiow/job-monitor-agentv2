@@ -1,4 +1,6 @@
 """Shared pieces for all fetchers."""
+import time
+
 import requests
 
 from ..textutil import make_job_id
@@ -7,15 +9,41 @@ USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 DEFAULT_TIMEOUT = 20
 
 
+RETRY_STATUSES = (429, 502, 503, 504)
+MAX_ATTEMPTS = 4
+MAX_BACKOFF = 30
+
+
+def _retry_delay(resp, attempt):
+    """Honour Retry-After (seconds) if sent, else back off 2s, 4s, 8s ... capped."""
+    try:
+        header = (getattr(resp, "headers", None) or {}).get("Retry-After")
+        if header:
+            return min(float(header), MAX_BACKOFF)
+    except (TypeError, ValueError):
+        pass
+    return min(2 ** (attempt + 1), MAX_BACKOFF)
+
+
+def _with_retries(send):
+    resp = send()
+    for attempt in range(MAX_ATTEMPTS - 1):
+        if resp.status_code not in RETRY_STATUSES:
+            break
+        time.sleep(_retry_delay(resp, attempt))
+        resp = send()
+    return resp
+
+
 def http_get(url, session=None, **kwargs):
     kwargs.setdefault("timeout", DEFAULT_TIMEOUT)
     kwargs.setdefault("headers", {"User-Agent": USER_AGENT})
-    return (session or requests).get(url, **kwargs)
+    return _with_retries(lambda: (session or requests).get(url, **kwargs))
 
 
 def http_post(url, session=None, **kwargs):
     kwargs.setdefault("timeout", DEFAULT_TIMEOUT)
-    return (session or requests).post(url, **kwargs)
+    return _with_retries(lambda: (session or requests).post(url, **kwargs))
 
 
 def make_job(cfg, title, url, company=None, location_text="", structured=False, description="", **extra):

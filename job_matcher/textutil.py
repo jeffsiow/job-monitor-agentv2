@@ -65,7 +65,7 @@ NAV_TEXT_BLACKLIST = {
 CTA_RE = re.compile(
     r"^\W*(read more|view( job| role| details| posting| opening| all)?|learn more|"
     r"apply( now| here| today)?|more info(rmation)?|see (details|more|all)|details|show more|"
-    r"skip\b.*|explore\b.*|search\b.*|browse\b.*)\W*$",
+    r"skip\b.*|explore\b.*|search\b.*|browse\b.*|find (your|a|the|an)\b.*|join (us|our|the)\b.*|discover\b.*)\W*$",
     re.IGNORECASE,
 )
 

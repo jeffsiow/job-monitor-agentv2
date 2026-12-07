@@ -24,7 +24,10 @@ def fetch_workday(cfg, session=None):
             payload["appliedFacets"]["locations"] = location_ids
         resp = http_post(api_url, session=session, json=payload, headers={"Content-Type": "application/json"})
         if resp.status_code != 200:
-            print("[WARN] Workday (" + cfg["name"] + ") returned status " + str(resp.status_code))
+            msg = "Workday (" + cfg["name"] + ") returned status " + str(resp.status_code)
+            if offset == 0:
+                raise RuntimeError(msg)  # nothing fetched: report a failure, not a silent "0 postings"
+            print("[WARN] " + msg + " at offset " + str(offset) + "; keeping the " + str(len(jobs)) + " postings already fetched")
             break
         data = resp.json()
         postings = data.get("jobPostings", [])

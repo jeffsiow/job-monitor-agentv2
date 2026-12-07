@@ -1,4 +1,7 @@
 """Small JSON-API / CMS boards: BambooHR, Workable, WordPress-hosted careers pages."""
+import re
+from urllib.parse import urljoin, urlparse
+
 from bs4 import BeautifulSoup
 
 from ..textutil import has_role_word, html_to_text, is_plausible_title
@@ -28,7 +31,7 @@ def fetch_bamboohr(cfg, session=None):
                 detail_json_url=base + "/" + str(result.get("id", "")) + "/detail",
             ))
     else:
-        print("[WARN] " + cfg["name"] + " BambooHR returned status " + str(resp.status_code))
+        raise RuntimeError("BambooHR (" + cfg["name"] + ") returned status " + str(resp.status_code))
     print("[INFO] " + cfg["name"] + ": Found " + str(len(jobs)) + " postings.")
     return jobs
 
@@ -58,7 +61,7 @@ def fetch_workable(cfg, session=None):
                 location_text, structured=True,
             ))
     else:
-        print("[WARN] " + cfg["name"] + " Workable returned status " + str(resp.status_code))
+        raise RuntimeError("Workable (" + cfg["name"] + ") returned status " + str(resp.status_code))
     print("[INFO] " + cfg["name"] + ": Found " + str(len(jobs)) + " postings.")
     return jobs
 
@@ -86,24 +89,76 @@ def parse_wordpress_roles(content_html):
     return roles
 
 
+def parse_careers_links(html, base_url):
+    """Fallback for CMS pages whose roles are a list of cards, each with a 'View job description' style
+    link to its own page. The title is the heading in the card; returns [(title, url, blurb), ...]."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    host = urlparse(base_url).netloc
+    roles, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        label = a.get_text(" ", strip=True).lower()
+        if "description" not in label and not re.search(r"\b(view|read|apply|learn)\b.*\b(job|role|position|posting)\b", label):
+            continue
+        url = urljoin(base_url, a["href"])
+        if urlparse(url).netloc != host or url.rstrip("/") == base_url.rstrip("/") or url in seen:
+            continue
+        node, title, blurb = a, None, ""
+        for _ in range(5):
+            node = node.parent
+            if node is None:
+                break
+            heads = [h.get_text(" ", strip=True) for h in node.find_all(HEADING_TAGS)]
+            heads = [h for h in heads if h and is_plausible_title(h) and has_role_word(h)]
+            if heads:
+                title = heads[0]
+                blurb = " ".join(p.get_text(" ", strip=True) for p in node.find_all("p"))[:2500]
+                break
+        if title:
+            seen.add(url)
+            roles.append((title, url, blurb))
+    return roles
+
+
 def fetch_wordpress_json(cfg, session=None):
-    """cfg: base_url (site root), page_slug (default 'careers')."""
+    """cfg: base_url (site root), page_slug (default 'careers').
+
+    Tries the WordPress REST API first; if that is blocked or returns something that is not JSON
+    (security plugins often do this), falls back to reading the public careers page HTML."""
     require(cfg, "name", "base_url")
     company = cfg.get("company", cfg["name"])
     base = cfg["base_url"].rstrip("/")
     slug = cfg.get("page_slug", "careers")
-    resp = http_get(base + "/wp-json/wp/v2/pages?slug=" + slug, session=session)
-    jobs = []
-    if resp.status_code == 200 and resp.json():
-        content = resp.json()[0].get("content", {}).get("rendered", "")
-        seen = set()
+    location_text = cfg.get("location_text", "")
+    structured = bool(location_text)
+    page_url = base + "/" + slug + "/"
+    jobs, seen = [], set()
+
+    content = None
+    try:
+        resp = http_get(base + "/wp-json/wp/v2/pages?slug=" + slug, session=session)
+        if resp.status_code == 200:
+            data = resp.json()
+            if data:
+                content = data[0].get("content", {}).get("rendered", "")
+    except ValueError:  # JSONDecodeError subclasses ValueError
+        print("[INFO] " + cfg["name"] + ": REST API did not return JSON, reading the page HTML instead.")
+
+    if content:
         for title, blurb in parse_wordpress_roles(content):
             if title.lower() in seen:
                 continue
             seen.add(title.lower())
-            jobs.append(make_job(
-                cfg, title, base + "/" + slug + "/", company, cfg.get("location_text", ""), structured=bool(cfg.get("location_text")),
-                description=blurb, url_is_unique=False,
-            ))
+            jobs.append(make_job(cfg, title, page_url, company, location_text, structured=structured,
+                                 description=blurb, url_is_unique=False))
+
+    if not jobs:
+        resp = http_get(page_url, session=session)
+        if resp.status_code != 200:
+            raise RuntimeError("careers page " + page_url + " returned status " + str(resp.status_code))
+        for title, url, blurb in parse_careers_links(resp.text, page_url):
+            if title.lower() in seen:
+                continue
+            seen.add(title.lower())
+            jobs.append(make_job(cfg, title, url, company, location_text, structured=structured, description=blurb))
     print("[INFO] " + cfg["name"] + ": Found " + str(len(jobs)) + " postings.")
     return jobs
