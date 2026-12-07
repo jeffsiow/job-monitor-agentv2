@@ -1,0 +1,26 @@
+# Starter sources for your own deployment. Copy to sources.yaml and edit.
+#
+# type: workday     -> Workday's JSON API. tenant / wd_host / site come from the careers URL:
+#                      https://<tenant>.<wd_host>.myworkdayjobs.com/<locale>/<site>
+#                      location_ids (optional) are the location facet ids from that site's search URL.
+# type: playwright  -> generic scraper for any careers page. Prefer a URL already filtered to your
+#                      city/remote. Optional: click_button_text, wait_until (domcontentloaded|networkidle),
+#                      extra_wait_seconds, scan_frames, company_from_posting.
+# type: bamboohr    -> subdomain          type: workable -> account
+# type: wordpress_json -> base_url, page_slug, location_text
+# type: psft_iframe -> url, location_text
+
+sources:
+  - name: example_workday
+    type: workday
+    company: "Example Co"
+    tenant: example
+    wd_host: wd1
+    site: Example_Careers
+    locale: en-US
+    # location_ids: ["<facet id>"]
+
+  - name: example_careers_page
+    type: playwright
+    company: "Another Co"
+    url: "https://careers.example.com/search?location=calgary"

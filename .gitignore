@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+*.json.tmp
+# your own files live on the `data` branch (or in a local checkout of it), never on main
+data/
+experience_library.md

@@ -1,0 +1,49 @@
+# Copy to config.yaml ON THE `data` BRANCH and edit. Every key is optional; anything you leave out uses the
+# built-in default (job_matcher/config.py). NOTE: the built-in defaults are tuned to a Calgary search, so
+# set location.match for your own area.
+
+location:
+  # Text that means "fine for me" (whole-word, case-insensitive).
+  match: [your city, your province or state, remote, work from home, telecommute, distributed]
+  # Country-only text ("Canada") is a weak signal.
+  weak: [your country]
+  # Places you do NOT want. A posting naming one (in its location OR its title) is treated as a mismatch.
+  reject: []
+  # "Remote" limited to these regions does not count unless a match/weak term also appears.
+  remote_excluded_regions: [united states, usa, u.s., us only, emea, apac, europe, uk, india, latam]
+  # Multiplier on the final score.
+  factors: {match: 1.0, weak: 0.95, unknown: 0.9, mismatch: 0.4}
+
+titles:
+  # Whole-word phrases. Boost-only titles score 1.0, avoid-only 0.0, anything else 0.5.
+  boost: [project manager, program manager]
+  avoid: [intern, internship]
+
+# Relative weights of the three scored parts (location is a multiplier, see above).
+weights: {semantic: 0.5, title: 0.25, feedback: 0.25}
+
+semantic:
+  backend: auto                    # auto | fastembed | lexical  (auto = fastembed, falling back to lexical)
+  model: BAAI/bge-small-en-v1.5
+  top_k: 3
+
+feedback:
+  k: 3
+  min_positive: 3                  # needs at least this many interested/applied jobs before feedback kicks in
+  min_negative: 3
+
+enrichment:                        # fetching job descriptions so scoring sees more than a title
+  enabled: true
+  max_fetches: 120
+  workers: 8
+  timeout_seconds: 15
+  deadline_seconds: 150
+  max_chars: 2500
+
+reports:
+  keep: 14                         # dated reports/report-*.html to keep (docs/index.html is always the latest)
+
+dashboard:
+  title: "Job Matching Dashboard — {today}"
+  github_repo: "owner/repo"        # pre-fills the Sync box; blank = use $GITHUB_REPOSITORY
+  data_branch: data                # where jobs_cache.json lives; Sync Now writes there

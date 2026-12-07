@@ -1,0 +1,58 @@
+name: Daily Job Matcher
+
+on:
+  schedule:
+    - cron: '0 13 * * *'   # 13:00 UTC = 6 AM MST / 7 AM MDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two at once (a manual run during the scheduled one would race on jobs_cache.json).
+concurrency:
+  group: daily-job-matcher
+  cancel-in-progress: false
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out code (main)
+        uses: actions/checkout@v4
+
+      - name: Check out your data (data branch)
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip                          # caches downloaded wheels between runs
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache Playwright browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Install Chromium (headless shell only)
+        run: playwright install --with-deps --only-shell chromium
+
+      - name: Cache embedding model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/job-matcher/models
+          key: embedding-model-${{ hashFiles('data/config.yaml') }}
+
+      - name: Run Job Matcher and push results to the data branch
+        env:
+          EXPERIENCE_LIBRARY: ${{ secrets.EXPERIENCE_LIBRARY }}
+          JOB_MATCHER_DATA: ${{ github.workspace }}/data
+        run: bash scripts/run_and_push.sh

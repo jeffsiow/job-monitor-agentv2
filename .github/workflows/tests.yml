@@ -1,0 +1,19 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # Only the light dependencies: tests use fixtures and the offline lexical embedder,
+      # so no browser, no model download.
+      - run: pip install requests pyyaml beautifulsoup4 numpy
+      - run: python -m unittest discover -v

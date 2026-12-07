@@ -1,0 +1,9 @@
+# Runtime dependencies. Deliberately torch-free: sentence-transformers pulled in PyTorch with CUDA wheels
+# (~2 GB) which was most of the workflow's install time. fastembed runs the same kind of model through
+# ONNX Runtime (~100 MB total).
+requests>=2.31,<3
+PyYAML>=6.0,<7
+beautifulsoup4>=4.12,<5
+numpy>=1.26,<3
+fastembed>=0.5,<1
+playwright>=1.49,<2      # 1.49+ launches the small chromium-headless-shell build
