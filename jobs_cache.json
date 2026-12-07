@@ -161,7 +161,10 @@
     "company": "Kanin Energy",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:18:06.891Z"
+    "updated_at": "2026-09-25T21:18:06.891Z",
+    "source": "kanin_energy",
+    "url": "https://kaninenergy.com/careers/",
+    "last_seen": "2026-12-07"
   },
   "2593a483feec0fcc": {
     "title": "Lead Platform Engineer",
@@ -217,7 +220,10 @@
     "company": "Kanin Energy",
     "status": "applied",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:18:18.546Z"
+    "updated_at": "2026-09-25T21:18:18.546Z",
+    "source": "kanin_energy",
+    "url": "https://kaninenergy.com/careers/",
+    "last_seen": "2026-12-07"
   },
   "c8c8e0b132cc6f7e": {
     "title": "Corporate Counsel",
@@ -540,7 +546,10 @@
     "company": "AVEVA",
     "status": "dismissed",
     "first_seen": "2026-09-24",
-    "updated_at": "2026-09-25T21:23:09.816Z"
+    "updated_at": "2026-09-25T21:23:09.816Z",
+    "source": "aveva",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Houston-Texas-United-States-of-America/Project-Leader_R011869-1",
+    "last_seen": "2026-12-07"
   },
   "4c4a4fe965072ce2": {
     "title": "Sr. Project Engineering Manager - Power Generation",
@@ -962,7 +971,10 @@
     "company": "Kanin Energy",
     "status": "dismissed",
     "first_seen": "2026-09-25",
-    "updated_at": "2026-09-25T21:06:29.083Z"
+    "updated_at": "2026-09-25T21:06:29.083Z",
+    "source": "kanin_energy",
+    "url": "https://kaninenergy.com/careers/",
+    "last_seen": "2026-12-07"
   },
   "b228a856f6f794ff": {
     "title": "Cyber Security Advisor-Architecture",
@@ -1307,7 +1319,10 @@
     "company": "AVEVA",
     "status": "dismissed",
     "first_seen": "2026-10-01",
-    "updated_at": "2026-10-02T15:43:01.068Z"
+    "updated_at": "2026-10-02T15:43:01.068Z",
+    "source": "aveva",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Houston-Texas-United-States-of-America/Senior-Technical-Success-Consultant_R015399",
+    "last_seen": "2026-12-07"
   },
   "3009431025035da8": {
     "title": "Application Support Engineer, Customer Support",
@@ -1635,7 +1650,10 @@
     "company": "AVEVA",
     "status": "dismissed",
     "first_seen": "2026-10-08",
-    "updated_at": "2026-10-08T14:50:19.981Z"
+    "updated_at": "2026-10-08T14:50:19.981Z",
+    "source": "aveva",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Calgary-Canada/Services-Senior-Staff-Project-Manager_R014910",
+    "last_seen": "2026-12-07"
   },
   "4522c81ae87f337d": {
     "title": "Project Engineering Manager - Water/Wastewater",
@@ -1670,7 +1688,10 @@
     "company": "Kanin Energy",
     "status": "dismissed",
     "first_seen": "2026-10-09",
-    "updated_at": "2026-10-20T17:53:45.653Z"
+    "updated_at": "2026-10-20T17:53:45.653Z",
+    "source": "kanin_energy",
+    "url": "https://kaninenergy.com/careers/",
+    "last_seen": "2026-12-07"
   },
   "5923526e84c006ee": {
     "title": "Arts Centre Specialist, On-Call",
@@ -2921,7 +2942,10 @@
     "company": "AVEVA",
     "status": "dismissed",
     "first_seen": "2026-11-09",
-    "updated_at": "2026-11-10T13:00:06.183Z"
+    "updated_at": "2026-11-10T13:00:06.183Z",
+    "source": "aveva",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Philadelphia-Pennsylvania-United-States-of-America/Senior-Manager---Product-Intelligence---Strategic-Insights_R015763-1",
+    "last_seen": "2026-12-07"
   },
   "e3f626178fa144a8": {
     "title": "Salesforce Tech Lead - Solution Architect",
@@ -2972,7 +2996,10 @@
     "title": "Global Events Keynote Lead",
     "company": "AVEVA",
     "status": "new",
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-10",
+    "source": "aveva",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Houston-Memorial-City/Global-Events-Keynote-Lead_R015319",
+    "last_seen": "2026-12-07"
   },
   "28939dd4a25fe92c": {
     "title": "Director of Professional Services, EMEA",
@@ -3725,15 +3752,6 @@
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-07"
-  },
-  "6ca36d9d245154e0": {
-    "status": "new",
-    "first_seen": "2026-12-07",
-    "title": "Find your next adventure",
-    "company": "Cognite",
-    "source": "cognite",
-    "url": "https://job-boards.eu.greenhouse.io/cognite",
     "last_seen": "2026-12-07"
   },
   "70dfcbf93daa50db": {
