@@ -136,13 +136,29 @@ def read_grid(frame):
     return headers, rows
 
 
+def _find_frame(page):
+    return next((f for f in page.frames if "airtable.com" in f.url), None)
+
+
 def _wait_for_frame(page, seconds=30):
-    for _ in range(seconds):
-        frame = next((f for f in page.frames if "airtable.com" in f.url), None)
+    """The embed is often lazy-loaded, so scroll the page a little while waiting."""
+    for i in range(seconds):
+        frame = _find_frame(page)
         if frame is not None:
             return frame
+        if i % 4 == 3:
+            page.mouse.wheel(0, 700)
         time.sleep(1)
     return None
+
+
+def _describe_page(page):
+    """What did we get instead of the embed? (consent wall, bot check, error page ...)"""
+    try:
+        body = page.inner_text("body")[:200].replace("\n", " ")
+    except Exception:  # noqa: BLE001
+        body = "?"
+    return "title=" + repr(page.title()[:80]) + " frames=" + str([f.url[:80] for f in page.frames]) + " body=" + repr(body)
 
 
 def fetch_airtable_embed(cfg, session=None):
@@ -167,8 +183,12 @@ def fetch_airtable_embed(cfg, session=None):
                 try:
                     page.goto(url, wait_until="domcontentloaded", timeout=45000)
                     frame = _wait_for_frame(page)
+                    if frame is None and entry.get("embed_url"):
+                        print("[INFO] " + cfg["name"] + ": no Airtable frame on the page (" + _describe_page(page) + "); opening the embed directly")
+                        page.goto(entry["embed_url"], wait_until="domcontentloaded", timeout=45000)
+                        frame = page.main_frame if "airtable.com" in page.url else None
                     if frame is None:
-                        print("[WARN] " + cfg["name"] + ": no Airtable frame found on " + url)
+                        print("[WARN] " + cfg["name"] + ": no Airtable frame found on " + url + " (" + _describe_page(page) + ")")
                         continue
                     print("[INFO] " + cfg["name"] + ": Airtable frame for " + url + " -> " + frame.url[:300])
                     time.sleep(extra_wait)
