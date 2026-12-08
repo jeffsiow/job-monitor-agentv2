@@ -12,8 +12,8 @@ from .base import USER_AGENT, make_job
 
 TITLE_HEADERS = ("job title", "title", "role", "position", "job", "name")
 COMPANY_HEADERS = ("company", "organization", "organisation", "employer")
-LOCATION_HEADERS = ("location", "city", "where")
-LINK_HEADERS = ("link", "url", "apply", "job link", "application")
+LOCATION_HEADERS = ("job location", "location", "city", "where")
+LINK_HEADERS = ("apply to job", "link", "url", "apply", "job link", "application")
 
 ROW_SELECTORS = [".dataRow", "[data-rowid]", "[role=row]"]
 CELL_SELECTORS = "[data-columnindex]"
@@ -29,9 +29,24 @@ def _column(headers, names):
     return None
 
 
-def parse_airtable_rows(headers, rows, cfg, page_url):
+def row_matches(headers, cells, require):
+    """require: {"Location|City": "calgary", "Remote": "onsite"}. Every key needs at least one of its
+    (|-separated) columns whose cell text contains the value, case-insensitively."""
+    for key, wanted in (require or {}).items():
+        names = [k.strip().lower() for k in key.split("|")]
+        ok = False
+        for i, h in enumerate(headers):
+            if any(n in h.strip().lower() for n in names) and i < len(cells) and wanted.lower() in cells[i][0].lower():
+                ok = True
+                break
+        if not ok:
+            return False
+    return True
+
+
+def parse_airtable_rows(headers, rows, cfg, page_url, require=None):
     """headers: [str]; rows: [[(cell_text, [hrefs]), ...], ...]. Returns job dicts."""
-    t_i = _column(headers, TITLE_HEADERS)
+    t_i = _column(headers, TITLE_HEADERS)  # NB "title" matches 'Position Title'; 'Role' is a category column here
     c_i = _column(headers, COMPANY_HEADERS)
     l_i = _column(headers, LOCATION_HEADERS)
     u_i = _column(headers, LINK_HEADERS)
@@ -39,6 +54,9 @@ def parse_airtable_rows(headers, rows, cfg, page_url):
         t_i = 0  # best guess: the grid's first (primary) column
     jobs, seen = [], set()
     for cells in rows:
+        if require and not row_matches(headers, cells, require):
+            continue
+
         def text(i):
             return re.sub(r"\s+", " ", cells[i][0]).strip() if i is not None and i < len(cells) else ""
         title, company, location = text(t_i), text(c_i), text(l_i)
@@ -59,26 +77,43 @@ def parse_airtable_rows(headers, rows, cfg, page_url):
     return jobs
 
 
-def _read_grid(frame):
-    headers = []
-    for sel in HEADER_SELECTORS:
-        els = frame.query_selector_all(sel)
-        if els:
-            headers = [e.inner_text().strip() for e in els]
-            break
+GRID_JS = """() => {
+  const rows = {}, order = [], heads = {};
+  document.querySelectorAll('[data-rowid]').forEach(r => {
+    const id = r.getAttribute('data-rowid');
+    if (!rows[id]) { rows[id] = {}; order.push(id); }
+    r.querySelectorAll('[data-columnindex]').forEach(c => {
+      rows[id][c.getAttribute('data-columnindex')] = {t: c.innerText || '', h: Array.from(c.querySelectorAll('a')).map(a => a.href)};
+    });
+  });
+  document.querySelectorAll('[data-columnindex]').forEach(h => {
+    if (h.closest('[data-rowid]')) return;
+    const i = h.getAttribute('data-columnindex');
+    if (!(i in heads) && (h.innerText || '').trim()) heads[i] = h.innerText.trim();
+  });
+  return {order, rows, heads};
+}"""
+
+
+def read_grid(frame):
+    """Returns (headers, rows) with cells aligned to headers by Airtable's column index."""
+    data = frame.evaluate(GRID_JS)
+    indexes = sorted({int(i) for r in data["rows"].values() for i in r} | {int(i) for i in data["heads"]})
+    headers = [data["heads"].get(str(i), "") for i in indexes]
     rows = []
-    for sel in ROW_SELECTORS:
-        els = frame.query_selector_all(sel)
-        if els:
-            for row in els:
-                cells = []
-                for cell in row.query_selector_all(CELL_SELECTORS):
-                    hrefs = [a.get_attribute("href") or "" for a in cell.query_selector_all("a")]
-                    cells.append((cell.inner_text(), hrefs))
-                if cells:
-                    rows.append(cells)
-            break
+    for rid in data["order"]:
+        row = data["rows"][rid]
+        rows.append([((row[str(i)]["t"], row[str(i)]["h"]) if str(i) in row else ("", [])) for i in indexes])
     return headers, rows
+
+
+def _wait_for_frame(page, seconds=30):
+    for _ in range(seconds):
+        frame = next((f for f in page.frames if "airtable.com" in f.url), None)
+        if frame is not None:
+            return frame
+        time.sleep(1)
+    return None
 
 
 def fetch_airtable_embed(cfg, session=None):
@@ -86,35 +121,40 @@ def fetch_airtable_embed(cfg, session=None):
     Optional: max_postings (default 300), extra_wait_seconds (default 6)."""
     from playwright.sync_api import sync_playwright  # lazy: only needed for browser-driven sources
 
-    urls = cfg.get("urls") or [cfg.get("url")]
-    max_postings = int(cfg.get("max_postings", 300))
+    entries = [u if isinstance(u, dict) else {"url": u} for u in (cfg.get("urls") or [cfg.get("url")])]
+    max_postings = int(cfg.get("max_postings", 300))  # per page
+    max_rows = int(cfg.get("max_rows_scanned", 2000))  # per page, matching or not
     extra_wait = cfg.get("extra_wait_seconds", 6)
     jobs, seen_ids, debug = [], set(), []
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         try:
-            page = browser.new_page(user_agent=USER_AGENT, viewport={"width": 1400, "height": 1000})
-            for url in filter(None, urls):
+            page = browser.new_page(user_agent=USER_AGENT, viewport={"width": 2400, "height": 1000})
+            for entry in entries:
+                url, require = entry.get("url"), entry.get("require")
+                if not url:
+                    continue
                 try:
                     page.goto(url, wait_until="domcontentloaded", timeout=45000)
-                    time.sleep(extra_wait)
-                    frame = next((f for f in page.frames if "airtable.com" in f.url), None)
+                    frame = _wait_for_frame(page)
                     if frame is None:
                         print("[WARN] " + cfg["name"] + ": no Airtable frame found on " + url)
                         continue
-                    stale = 0
-                    while len(jobs) < max_postings and stale < 3:
-                        headers, rows = _read_grid(frame)
-                        if len(debug) < 1 and headers:
+                    print("[INFO] " + cfg["name"] + ": Airtable frame for " + url + " -> " + frame.url[:300])
+                    time.sleep(extra_wait)
+                    stale, start, raw_seen = 0, len(jobs), set()
+                    while len(jobs) - start < max_postings and len(raw_seen) < max_rows and stale < 3:
+                        headers, rows = read_grid(frame)
+                        if len(debug) < 2 and headers:
                             debug.append((headers, [[c[0][:30] for c in r] for r in rows[:2]]))
-                        added = 0
-                        for job in parse_airtable_rows(headers, rows, cfg, url):
+                        fresh = [r for r in rows if tuple(c[0] for c in r[:3]) not in raw_seen]
+                        raw_seen.update(tuple(c[0] for c in r[:3]) for r in fresh)
+                        for job in parse_airtable_rows(headers, fresh, cfg, url, require):
                             if job["id"] not in seen_ids:
                                 seen_ids.add(job["id"])
                                 jobs.append(job)
-                                added += 1
-                        stale = stale + 1 if not added else 0
+                        stale = stale + 1 if not fresh else 0  # stop when scrolling reveals no new rows
                         page.mouse.move(700, 600)
                         page.mouse.wheel(0, 900)  # virtualised grid: scroll to render the next rows
                         time.sleep(1.2)

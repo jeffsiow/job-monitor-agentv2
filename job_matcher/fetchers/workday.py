@@ -22,7 +22,8 @@ def fetch_workday(cfg, session=None):
         payload = {"appliedFacets": {}, "limit": PAGE_SIZE, "offset": offset, "searchText": ""}
         if location_ids:
             payload["appliedFacets"]["locations"] = location_ids
-        resp = http_post(api_url, session=session, json=payload, headers={"Content-Type": "application/json"})
+        resp = http_post(api_url, session=session, json=payload, headers={"Content-Type": "application/json"},
+                         attempts=int(cfg.get("retries", 6)), backoff=5)  # Workday rate-limits shared CI addresses
         if resp.status_code != 200:
             msg = "Workday (" + cfg["name"] + ") returned status " + str(resp.status_code)
             if offset == 0:

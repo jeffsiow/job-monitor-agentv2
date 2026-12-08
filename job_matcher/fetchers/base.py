@@ -14,7 +14,7 @@ MAX_ATTEMPTS = 4
 MAX_BACKOFF = 30
 
 
-def _retry_delay(resp, attempt):
+def _retry_delay(resp, attempt, base=2):
     """Honour Retry-After (seconds) if sent, else back off 2s, 4s, 8s ... capped."""
     try:
         header = (getattr(resp, "headers", None) or {}).get("Retry-After")
@@ -22,28 +22,28 @@ def _retry_delay(resp, attempt):
             return min(float(header), MAX_BACKOFF)
     except (TypeError, ValueError):
         pass
-    return min(2 ** (attempt + 1), MAX_BACKOFF)
+    return min(base * 2 ** attempt, MAX_BACKOFF)
 
 
-def _with_retries(send):
+def _with_retries(send, attempts=MAX_ATTEMPTS, base=2):
     resp = send()
-    for attempt in range(MAX_ATTEMPTS - 1):
+    for attempt in range(attempts - 1):
         if resp.status_code not in RETRY_STATUSES:
             break
-        time.sleep(_retry_delay(resp, attempt))
+        time.sleep(_retry_delay(resp, attempt, base))
         resp = send()
     return resp
 
 
-def http_get(url, session=None, **kwargs):
+def http_get(url, session=None, attempts=MAX_ATTEMPTS, backoff=2, **kwargs):
     kwargs.setdefault("timeout", DEFAULT_TIMEOUT)
     kwargs.setdefault("headers", {"User-Agent": USER_AGENT})
-    return _with_retries(lambda: (session or requests).get(url, **kwargs))
+    return _with_retries(lambda: (session or requests).get(url, **kwargs), attempts, backoff)
 
 
-def http_post(url, session=None, **kwargs):
+def http_post(url, session=None, attempts=MAX_ATTEMPTS, backoff=2, **kwargs):
     kwargs.setdefault("timeout", DEFAULT_TIMEOUT)
-    return _with_retries(lambda: (session or requests).post(url, **kwargs))
+    return _with_retries(lambda: (session or requests).post(url, **kwargs), attempts, backoff)
 
 
 def make_job(cfg, title, url, company=None, location_text="", structured=False, description="", **extra):

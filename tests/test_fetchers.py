@@ -174,6 +174,15 @@ class Airtable(unittest.TestCase):
         self.assertTrue(jobs[0]["location_structured"])
 
 
+    def test_row_filters(self):
+        from job_matcher.fetchers.airtable import row_matches
+        h = ["Position Title", "Remote", "Job Location", "City"]
+        cells = [("x", []), ("Onsite only", []), ("Calgary, AB", []), ("", [])]
+        self.assertTrue(row_matches(h, cells, {"Job Location|City": "calgary", "Remote": "onsite"}))
+        self.assertFalse(row_matches(h, cells, {"Job Location|City": "toronto"}))
+        self.assertFalse(row_matches(h, cells, {"Remote": "remote only"}))
+
+
 class SourceCleanup(unittest.TestCase):
     def test_icims_double_links_collapse(self):
         from job_matcher.fetchers import dedupe_within_source
