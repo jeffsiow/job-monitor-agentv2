@@ -224,6 +224,21 @@ class Airtable(unittest.TestCase):
         self.assertEqual((stats["too_old"], stats["unparsed_dates"]), (1, 1))
 
 
+class WorkdayConfigHelper(unittest.TestCase):
+    def test_url_to_entry(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("workday_config", "scripts/workday_config.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        e = mod.workday_entry("https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers?locations=ce13858e525f100c6c92e5ed60dd0000&q=x")
+        self.assertEqual((e["tenant"], e["wd_host"], e["site"], e["locale"]), ("aveva", "wd3", "AVEVA_careers", "en-GB"))
+        self.assertEqual(e["location_ids"], ["ce13858e525f100c6c92e5ed60dd0000"])
+        e = mod.workday_entry("https://acme.wd1.myworkdayjobs.com/External?locations=a&locations=b")
+        self.assertEqual((e["site"], e["locale"], e["location_ids"]), ("External", "en-US", ["a", "b"]))
+        with self.assertRaises(ValueError):
+            mod.workday_entry("https://example.com/jobs")
+
+
 class SourceCleanup(unittest.TestCase):
     def test_icims_double_links_collapse(self):
         from job_matcher.fetchers import dedupe_within_source
