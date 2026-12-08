@@ -30,9 +30,9 @@ sources:
     location_ids: ["ce13858e525f100c6c92e5ed60dd0000"]
 
   - name: cognite
-    type: playwright
+    type: greenhouse
     company: "Cognite"
-    url: "https://www.cognite.com/en/company/careers?location=USA+%28remote%29#open-positions"
+    board: cognite   # https://job-boards.eu.greenhouse.io/cognite/
 
   #- name: c3ai
   #  type: playwright
@@ -88,7 +88,10 @@ sources:
   - name: hexagon
     type: playwright
     company: "Hexagon"
-    url: "https://careers-hexagonpositioning.icims.com/jobs/search?ss=1&searchLocation=--Calgary%2C+AB%2C+Canada+%2B+Tucson%2C+AZ%2C+United+States"
+    # hexagon.com renders its own job list client-side (filters are in the URL hash)
+    url: "https://hexagon.com/company/careers/job-listings#jl_country=Canada&nearme=1&jl_e=0"
+    wait_until: networkidle
+    extra_wait_seconds: 10
 
   # --- Kept from before ---
   - name: black_veatch
