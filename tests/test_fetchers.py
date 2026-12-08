@@ -183,6 +183,22 @@ class Airtable(unittest.TestCase):
         self.assertFalse(row_matches(h, cells, {"Remote": "remote only"}))
 
 
+    def test_date_filter(self):
+        from datetime import date
+        from job_matcher.fetchers.airtable import parse_airtable_rows, parse_listed_date
+        self.assertEqual(parse_listed_date("2026-12-01"), date(2026, 12, 1))
+        self.assertEqual(parse_listed_date("12/1/2026"), date(2026, 12, 1))
+        self.assertEqual(parse_listed_date("Dec 1, 2026"), date(2026, 12, 1))
+        self.assertIsNone(parse_listed_date("yesterday"))
+        headers = ["Position Title", "Company", "Date first listed"]
+        mk = lambda d: [("Senior Project Manager " + d, []), ("Acme", []), (d, [])]
+        stats = {}
+        jobs = parse_airtable_rows(headers, [mk("2026-12-05"), mk("2026-11-01"), mk("soon")], {"name": "ctl", "max_age_days": 14},
+                                   "https://x", today=date(2026, 12, 8), stats=stats)
+        self.assertEqual(len(jobs), 2)  # recent kept, old dropped, unreadable kept (and counted)
+        self.assertEqual((stats["too_old"], stats["unparsed_dates"]), (1, 1))
+
+
 class SourceCleanup(unittest.TestCase):
     def test_icims_double_links_collapse(self):
         from job_matcher.fetchers import dedupe_within_source

@@ -1,7 +1,12 @@
 """Workday's public CXS search API (the same endpoint the careers site's own search box calls)."""
-from .base import http_post, make_job, require
+from .base import USER_AGENT, http_post, make_job, require
 
 PAGE_SIZE = 20
+# Browser-like headers: some Workday tenants throttle the default python-requests identity.
+WORKDAY_HEADERS = {
+    "Content-Type": "application/json", "Accept": "application/json",
+    "User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9",
+}
 
 
 def fetch_workday(cfg, session=None):
@@ -22,7 +27,7 @@ def fetch_workday(cfg, session=None):
         payload = {"appliedFacets": {}, "limit": PAGE_SIZE, "offset": offset, "searchText": ""}
         if location_ids:
             payload["appliedFacets"]["locations"] = location_ids
-        resp = http_post(api_url, session=session, json=payload, headers={"Content-Type": "application/json"},
+        resp = http_post(api_url, session=session, json=payload, headers=WORKDAY_HEADERS,
                          attempts=int(cfg.get("retries", 6)), backoff=5)  # Workday rate-limits shared CI addresses
         if resp.status_code != 200:
             msg = "Workday (" + cfg["name"] + ") returned status " + str(resp.status_code)
