@@ -1337,20 +1337,22 @@
   "8a6377bb312acbc6": {
     "title": "Project Manager - Underground Transmission",
     "company": "Black & Veatch",
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-10-01",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Burlington-Project-Manager-Underground-Transmission-MA-01803/1292506401/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:57:54.122Z"
   },
   "456b02c92dd77d91": {
     "title": "Project Manager - Transmission",
     "company": "Black & Veatch",
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-10-01",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Burlington-Project-Manager-Transmission-MA-01803/1292507701/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:57:53.729Z"
   },
   "ea6d0774e396319c": {
     "title": "Managing Consultant (Enterprise Data Architect)",
@@ -2998,11 +3000,12 @@
   "a6dee795a60935cc": {
     "title": "Global Events Keynote Lead",
     "company": "AVEVA",
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-11-10",
     "source": "aveva",
     "url": "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers/job/Houston-Memorial-City/Global-Events-Keynote-Lead_R015319",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-07",
+    "updated_at": "2026-12-08T17:57:58.525Z"
   },
   "28939dd4a25fe92c": {
     "title": "Director of Professional Services, EMEA",
@@ -3533,112 +3536,124 @@
     "last_seen": "2026-12-07"
   },
   "81a55774d4c52bd8": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior Solutions Engineer, Public Sector California Full-time · Hybrid, Remote",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/c2VuaW9yLXNvbHV0aW9ucy1lbmdpbmVlci1wdWJsaWMtc2VjdG9y",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:57:52.722Z"
   },
   "49879bf840a2bed6": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "System Performance Engineer - Staff/Principal",
     "company": "Seeq",
     "source": "seeq",
     "url": "https://apply.workable.com/seeq/j/7A6CEE096F/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:57:57.261Z"
   },
   "481f2e4d9aff8e9d": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior Project Manager - Water/Wastewater",
     "company": "Black & Veatch",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Kansas-City-Senior-Project-Manager-WaterWastewater-MO-64101/1461959233/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:57:54.540Z"
   },
   "1214bd64d21b4bd1": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Hexagon SmartPlant 3D (S3D) Lead Administrator",
     "company": "Black & Veatch",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Calgary-Hexagon-SmartPlant-3D-%28S3D%29-Lead-Administrator-AB/1463215933/",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-07",
+    "updated_at": "2026-12-08T17:58:01.861Z"
   },
   "1efb8e75764bf887": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Plant Operator Trainee, Wastewater Treatment Plant",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:05.015Z"
   },
   "061f493c9c35e2af": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Platform Software Engineer - Staff/Principal",
     "company": "Seeq",
     "source": "seeq",
     "url": "https://apply.workable.com/seeq/j/A17AA09FC1/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:02.989Z"
   },
   "5fd705fd01bc3881": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "(Referral Eligible) Senior Operator, Wastewater Collection",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:07.753Z"
   },
   "aefaf6c732483b5f": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Facility Planner",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:07.144Z"
   },
   "6ad9bd6fe300194a": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "(Referral Eligible) Senior Operator, Drinking Water Distribution",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:08.100Z"
   },
   "6956ac3bd5511c42": {
-    "status": "new",
+    "status": "interested",
     "first_seen": "2026-12-07",
     "title": "Manager, Asset Management Delivery",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:11.011Z"
   },
   "a664b24b562d8527": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Machine Learning & AI Engineer Mumbai Full-time · On-site",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/bWFjaGluZS1sZWFybmluZy1haS1lbmdpbmVlci03MThtbm0",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:14.506Z"
   },
   "0102cdd4d8a833b4": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Product Manager",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3624?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:59:41.224Z"
   },
   "f1d33c3d6698fbed": {
     "status": "new",
@@ -3650,13 +3665,14 @@
     "last_seen": "2026-12-07"
   },
   "9ca92c9baec1edbe": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior AI Solutions Consultant – Financial Crime",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3181?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:58:14.125Z"
   },
   "3caf9616d9465b9c": {
     "status": "new",
@@ -3668,22 +3684,24 @@
     "last_seen": "2026-12-07"
   },
   "158df048f1343629": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Business Improvement Strategist",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-07",
+    "updated_at": "2026-12-08T17:59:18.069Z"
   },
   "8f9a5721dc4bcc6a": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior Manager, Customer Insights ( Onsite-Portland Oregon)",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3072?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:59:44.158Z"
   },
   "e4f567e249ee34f5": {
     "status": "new",
@@ -3695,31 +3713,34 @@
     "last_seen": "2026-12-07"
   },
   "efc8cda12e83cf3e": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Information Management Advisor",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:59:41.832Z"
   },
   "2b5b4d6650c9a193": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Software Engineer, Backend Maharashtra Full-time · On-site",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/c29mdHdhcmUtZW5naW5lZXItYmFja2VuZA",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:59:45.626Z"
   },
   "28c75fccab889874": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Forward Deployment Engineer",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3464?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:05.375Z"
   },
   "8b98233178384bc9": {
     "status": "new",
@@ -3731,13 +3752,14 @@
     "last_seen": "2026-12-07"
   },
   "727965a61324383a": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Manager, Customer Insights-Onsite- Phoenix",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3077?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T17:59:44.696Z"
   },
   "d0fad01b060648f3": {
     "status": "new",
@@ -3749,22 +3771,24 @@
     "last_seen": "2026-12-07"
   },
   "2ebbbad1d3174b46": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Business Strategist",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:05.785Z"
   },
   "70dfcbf93daa50db": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Executive IT Support Specialist",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3690?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:06.219Z"
   },
   "2620a26ce86a4c61": {
     "status": "new",
@@ -3776,31 +3800,34 @@
     "last_seen": "2026-12-07"
   },
   "782718712b1f9654": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Labour Relations Lawyer",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:09.516Z"
   },
   "66d882a79f1839c5": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Calgary Police Service - Director, Facilities Management and Security Services",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:07.064Z"
   },
   "b9c42be37b5ca1cd": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Forward Deployed Engineer",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3323?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:10.596Z"
   },
   "ab30f0f733e4424a": {
     "status": "new",
@@ -3812,22 +3839,24 @@
     "last_seen": "2026-12-07"
   },
   "0f6d3af9b4ff2fe2": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Journeyperson 1 Heavy Equipment Technician AMENDMENT",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:46.199Z"
   },
   "1f53a200d8b229d6": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Technical Consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3285?lang=en-us",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:37.342Z"
   },
   "e15680808cdd0f3e": {
     "status": "new",
@@ -3839,13 +3868,14 @@
     "last_seen": "2026-12-07"
   },
   "ccdd578083208386": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Technical consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3219?lang=en-us",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-07",
+    "updated_at": "2026-12-08T18:00:39.018Z"
   },
   "7919420c969422a0": {
     "status": "new",
@@ -3857,13 +3887,14 @@
     "last_seen": "2026-12-07"
   },
   "684c75b09a34d355": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Technical Consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3216?lang=en-us",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-07",
+    "updated_at": "2026-12-08T18:00:39.391Z"
   },
   "27913bd5dc76f17e": {
     "status": "new",
@@ -3875,121 +3906,134 @@
     "last_seen": "2026-12-07"
   },
   "60c9bf073d765de7": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "System Performance Engineer - Staff/Principal",
     "company": "Seeq",
     "source": "seeq",
     "url": "https://apply.workable.com/seeq/j/0778ACFC73/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:11.992Z"
   },
   "1db22a849ad75d02": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Software Architect: AEC Platform Data",
     "company": "Autodesk",
     "source": "autodesk",
     "url": "https://jobs.autodesk.com/careers?start=0&location=calgary&pid=1443152973457&sort_by=distance&filter_distance=160&filter_include_remote=1&filter_include_relocation=0",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:40.819Z"
   },
   "6e98bf5a639b7920": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Technology Executive - Life Sciences, Manufacturing",
     "company": "Apex Systems",
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/8345_crp/technology-executive---life-sciences-manufacturing",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:44.999Z"
   },
   "320daf27982fa254": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Neighbourhood Partnership Coordinator",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:41.205Z"
   },
   "d02628b30c7173c4": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Office Administrator",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:45.781Z"
   },
   "a231ac4f75469237": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Support Specialist, Enterprise",
     "company": "Apex Systems",
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/8352_crp/support-specialist-enterprise",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:00:46.689Z"
   },
   "a31d920a2d720e2d": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Delivery, Senior Consultant",
     "company": "Apex Systems",
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/8349_crp/delivery-senior-consultant",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:00.079Z"
   },
   "e379d8615384c68e": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Safety Advisor - AMENDMENT",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:01.126Z"
   },
   "fe293f2b3ab704eb": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Security Systems Technician",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:01.909Z"
   },
   "88b72e2d494b9240": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Administrative Assistant - AMENDMENT",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:03.201Z"
   },
   "e782386d23e53de5": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Calgary Police Service - Legal Counsel",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:03.595Z"
   },
   "42d1342022f56632": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior Solutions Sales Executive, Infor Healthcare",
     "company": "Apex Systems",
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/3061236_crp/senior-solutions-sales-executive-infor-healthcare",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:03.983Z"
   },
   "a5749fdaa6227534": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-07",
     "title": "Senior Construction Manager - Tunnels - Toronto",
     "company": "Black & Veatch",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Markham-Senior-Construction-Manager-Tunnels-Toronto-ON/1462709533/",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-08",
+    "updated_at": "2026-12-08T18:01:04.337Z"
   },
   "2592c9ad4e837213": {
     "status": "new",
