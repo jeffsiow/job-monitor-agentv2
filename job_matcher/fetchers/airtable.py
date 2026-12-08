@@ -15,7 +15,7 @@ TITLE_HEADERS = ("job title", "title", "role", "position", "job", "name")
 COMPANY_HEADERS = ("company", "organization", "organisation", "employer")
 LOCATION_HEADERS = ("job location", "location", "city", "where")
 DATE_HEADERS = ("date first listed", "date listed", "date posted", "posted", "date")
-DATE_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%Y/%m/%d")
+DATE_FORMATS = ("%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y", "%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%Y/%m/%d")
 LINK_HEADERS = ("apply to job", "link", "url", "apply", "job link", "application")
 
 ROW_SELECTORS = [".dataRow", "[data-rowid]", "[role=row]"]
@@ -32,11 +32,11 @@ def _column(headers, names):
     return None
 
 
-def parse_listed_date(text):
+def parse_listed_date(text, first_format=None):
     """Best-effort date from an Airtable date cell; None when the format is not recognised."""
     t = re.sub(r"\s+", " ", text or "").strip()
     for candidate in (t, t[:10]):
-        for fmt in DATE_FORMATS:
+        for fmt in ((first_format,) if first_format else ()) + DATE_FORMATS:
             try:
                 return datetime.strptime(candidate, fmt).date()
             except ValueError:
@@ -82,7 +82,7 @@ def parse_airtable_rows(headers, rows, cfg, page_url, require=None, today=None, 
             return re.sub(r"\s+", " ", cells[i][0]).strip() if i is not None and i < len(cells) else ""
         title, company, location = text(t_i), text(c_i), text(l_i)
         if max_age is not None and d_i is not None:
-            listed = parse_listed_date(text(d_i))
+            listed = parse_listed_date(text(d_i), cfg.get("date_format"))
             if listed is None:
                 stats["unparsed_dates"] = stats.get("unparsed_dates", 0) + 1
                 stats.setdefault("date_sample", text(d_i))  # keep the row; the sample shows the format to support

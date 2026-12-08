@@ -187,7 +187,8 @@ class Airtable(unittest.TestCase):
         from datetime import date
         from job_matcher.fetchers.airtable import parse_airtable_rows, parse_listed_date
         self.assertEqual(parse_listed_date("2026-12-01"), date(2026, 12, 1))
-        self.assertEqual(parse_listed_date("12/1/2026"), date(2026, 12, 1))
+        self.assertEqual(parse_listed_date("05/12/2026"), date(2026, 12, 5))  # day first, as the Airtable view shows
+        self.assertEqual(parse_listed_date("12/25/2026"), date(2026, 12, 25))  # impossible as d/m: falls back to m/d
         self.assertEqual(parse_listed_date("Dec 1, 2026"), date(2026, 12, 1))
         self.assertIsNone(parse_listed_date("yesterday"))
         headers = ["Position Title", "Company", "Date first listed"]
