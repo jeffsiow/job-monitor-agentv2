@@ -1,4 +1,5 @@
 """Small JSON-API / CMS boards: BambooHR, Workable, WordPress-hosted careers pages."""
+import html
 import re
 from urllib.parse import urljoin, urlparse
 
@@ -63,6 +64,30 @@ def fetch_workable(cfg, session=None):
     else:
         raise RuntimeError("Workable (" + cfg["name"] + ") returned status " + str(resp.status_code))
     print("[INFO] " + cfg["name"] + ": Found " + str(len(jobs)) + " postings.")
+    return jobs
+
+
+def fetch_greenhouse(cfg, session=None):
+    """Greenhouse public job-board API. cfg: board (the slug, e.g. 'cognite'); optional api_url override
+    (default https://boards-api.greenhouse.io/v1/boards/<board>/jobs). Works for boards hosted on
+    job-boards.greenhouse.io and job-boards.eu.greenhouse.io; the response lists every open job at once."""
+    require(cfg, "name", "board")
+    company = cfg.get("company", cfg["name"])
+    api = cfg.get("api_url") or "https://boards-api.greenhouse.io/v1/boards/" + cfg["board"] + "/jobs"
+    resp = http_get(api, session=session, params={"content": "true"})
+    if resp.status_code != 200:
+        raise RuntimeError("Greenhouse (" + cfg["name"] + ") returned status " + str(resp.status_code))
+    jobs = []
+    for item in resp.json().get("jobs", []):
+        title = (item.get("title") or "").strip()
+        url = item.get("absolute_url") or ""
+        if not title or not url:
+            continue
+        loc = item.get("location")
+        location_text = (loc.get("name") if isinstance(loc, dict) else "") or ""
+        jobs.append(make_job(cfg, title, url, company, location_text, structured=True,
+                             description=html_to_text(html.unescape(item.get("content") or ""), 2500)))
+    print("[INFO] " + cfg["name"] + " (Greenhouse): Found " + str(len(jobs)) + " postings.")
     return jobs
 
 

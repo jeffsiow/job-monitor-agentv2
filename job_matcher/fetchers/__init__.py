@@ -1,7 +1,7 @@
 """Fetcher registry. Add a new source type by writing a function(cfg, session=None) -> [job, ...] and listing it here."""
 import re
 
-from .boards import fetch_bamboohr, fetch_wordpress_json, fetch_workable
+from .boards import fetch_bamboohr, fetch_greenhouse, fetch_wordpress_json, fetch_workable
 from .generic import fetch_playwright_generic
 from .peoplesoft import fetch_peoplesoft_iframe
 from .workday import fetch_workday
@@ -10,6 +10,7 @@ TYPE_HANDLERS = {
     "workday": fetch_workday,
     "playwright": fetch_playwright_generic,
     "bamboohr": fetch_bamboohr,
+    "greenhouse": fetch_greenhouse,
     "workable": fetch_workable,
     "wordpress_json": fetch_wordpress_json,
     "psft_iframe": fetch_peoplesoft_iframe,

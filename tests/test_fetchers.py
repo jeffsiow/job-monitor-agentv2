@@ -1,7 +1,7 @@
 import unittest
 
 from job_matcher.fetchers import fetch_source
-from job_matcher.fetchers.boards import fetch_bamboohr, fetch_workable, fetch_wordpress_json, parse_wordpress_roles
+from job_matcher.fetchers.boards import fetch_bamboohr, fetch_greenhouse, fetch_workable, fetch_wordpress_json, parse_wordpress_roles
 from job_matcher.fetchers.workday import fetch_workday
 
 from .helpers import FakeResponse, FakeSession
@@ -142,6 +142,22 @@ class WordPress(unittest.TestCase):
         session = FakeSession(routes={"/wp-json/": NotJson()}, default=FakeResponse(status=403))
         with self.assertRaises(RuntimeError):
             fetch_wordpress_json({"name": "k", "base_url": "https://kaninenergy.com"}, session=session)
+
+
+class Greenhouse(unittest.TestCase):
+    def test_fetch(self):
+        payload = {"jobs": [{"title": "Senior Project Manager", "absolute_url": "https://job-boards.eu.greenhouse.io/cognite/jobs/1",
+                             "location": {"name": "USA (remote)"}, "content": "&lt;p&gt;Lead &amp;amp; deliver&lt;/p&gt;"},
+                            {"title": "", "absolute_url": "x"}]}
+        [j] = fetch_greenhouse({"name": "cognite", "company": "Cognite", "board": "cognite"}, session=FakeSession(default=FakeResponse(payload)))
+        self.assertEqual(j["location_text"], "USA (remote)")
+        self.assertTrue(j["location_structured"])
+        self.assertIn("Lead", j["description"])
+
+    def test_error_and_missing_board(self):
+        with self.assertRaises(RuntimeError):
+            fetch_greenhouse({"name": "c", "board": "c"}, session=FakeSession(default=FakeResponse(status=404)))
+        self.assertIn("board", fetch_source({"name": "c", "type": "greenhouse"})[1])
 
 
 class SourceCleanup(unittest.TestCase):
