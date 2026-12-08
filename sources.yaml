@@ -103,6 +103,8 @@ sources:
       - url: "https://www.climatetechlist.com/jobs?remote=remote-only"
         require: {"Remote": "remote"}
       - url: "https://www.climatetechlist.com/jobs?location=calgary&remote=onsite-only"
+        # fallback if the page's iframe doesn't load: the same Airtable view with the page's own filters
+        embed_url: "https://airtable.com/embed/appo9WyVgYvpap792/shrbAhhxKqvWjaJMs?viewControls=on&filter_Remote=%F0%9F%8F%A2Onsite%20only&filterContains_Location=calgary"
         require: {"Job Location|City|Location": "calgary", "Remote": "onsite"}
 
   - name: kanin_energy
