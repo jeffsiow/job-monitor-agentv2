@@ -247,7 +247,7 @@
     "updated_at": "2026-09-25T21:18:23.002Z"
   },
   "4724a5ed93296bac": {
-    "title": "Senior Geologist (Limited Term – 12 months)",
+    "title": "Senior Geologist (Limited Term \u2013 12 months)",
     "company": "Eavor Technologies",
     "status": "dismissed",
     "first_seen": "2026-09-24",
@@ -1035,7 +1035,7 @@
     "updated_at": "2026-09-25T21:14:02.340Z"
   },
   "7918c7272bfe96bc": {
-    "title": "Senior Consultant – Monitoring & Observability",
+    "title": "Senior Consultant \u2013 Monitoring & Observability",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-09-25",
@@ -1153,7 +1153,7 @@
     "updated_at": "2026-09-26T13:15:33.840Z"
   },
   "ab3ed7ff18a3829f": {
-    "title": "Solutions Consultant (PreSales/Design Lead) – Retail/Supply Chain",
+    "title": "Solutions Consultant (PreSales/Design Lead) \u2013 Retail/Supply Chain",
     "company": "SymphonyAI",
     "status": "applied",
     "first_seen": "2026-09-26",
@@ -1188,7 +1188,7 @@
     "updated_at": "2026-09-30T20:55:08.983Z"
   },
   "6e428373ec60d219": {
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "status": "applied",
     "first_seen": "2026-09-29",
@@ -1271,7 +1271,7 @@
     "updated_at": "2026-09-30T20:56:27.606Z"
   },
   "c5ad25490e7cd09e": {
-    "title": "Software Engineer – Java",
+    "title": "Software Engineer \u2013 Java",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-09-30",
@@ -1427,7 +1427,7 @@
     "updated_at": "2026-10-02T14:55:57.936Z"
   },
   "d3c572960a3f38d1": {
-    "title": "Technical Project Manager – Financial Services (AI-first)",
+    "title": "Technical\u202fProject Manager \u2013 Financial Services (AI-first)",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-10-02",
@@ -1841,7 +1841,7 @@
     "updated_at": "2026-10-20T17:53:49.648Z"
   },
   "74ce1a2f02b58cfb": {
-    "title": "Senior Vice President – Engineering (Retail CPG  / Grocery / Consumer Product)",
+    "title": "Senior Vice President \u2013 Engineering (Retail CPG  / Grocery / Consumer Product)",
     "company": "SymphonyAI",
     "status": "new",
     "first_seen": "2026-10-13"
@@ -1938,7 +1938,7 @@
     "first_seen": "2026-10-14"
   },
   "940d8517483fb140": {
-    "title": "Senior Vice President – Engineering (Retail CPG  / Grocery / Consumer Product) (H/F)",
+    "title": "Senior Vice President \u2013 Engineering (Retail CPG  / Grocery / Consumer Product) (H/F)",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-10-14",
@@ -2065,7 +2065,7 @@
     "updated_at": "2026-10-20T17:52:55.693Z"
   },
   "8d1b15c489dcc390": {
-    "title": "Leader in Asset Information  Mapping",
+    "title": "Leader in Asset Information\u00a0 Mapping",
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-10-17",
@@ -2811,7 +2811,7 @@
     "updated_at": "2026-11-06T20:58:04.387Z"
   },
   "01f8b7695c3459a4": {
-    "title": "Workforce Support Consultant  - AMENDMENT",
+    "title": "Workforce Support Consultant\u00a0 - AMENDMENT",
     "company": "City of Calgary",
     "status": "dismissed",
     "first_seen": "2026-11-05",
@@ -3079,13 +3079,13 @@
     "first_seen": "2026-11-11"
   },
   "41a9d6b7bd81793d": {
-    "title": "Lead Data Scientist – Demand Forecasting & Optimization",
+    "title": "Lead Data Scientist \u2013 Demand Forecasting & Optimization",
     "company": "SymphonyAI",
     "status": "new",
     "first_seen": "2026-11-11"
   },
   "6816ff04acf3e690": {
-    "title": "Pre-Sales Consultant – Financial Crime (Financial Services)",
+    "title": "Pre-Sales Consultant \u2013 Financial Crime (Financial Services)",
     "company": "SymphonyAI",
     "status": "new",
     "first_seen": "2026-11-11"
@@ -3130,7 +3130,7 @@
     "first_seen": "2026-11-12"
   },
   "2bf7bb9fbb08c0b9": {
-    "title": "Sales Executive (Director) – Retail/CPG (Singapore based, Relocation provided)",
+    "title": "Sales Executive (Director) \u2013\u00a0Retail/CPG (Singapore based, Relocation provided)",
     "company": "SymphonyAI",
     "status": "dismissed",
     "first_seen": "2026-11-12",
@@ -3538,7 +3538,7 @@
   "81a55774d4c52bd8": {
     "status": "dismissed",
     "first_seen": "2026-12-07",
-    "title": "Senior Solutions Engineer, Public Sector California Full-time · Hybrid, Remote",
+    "title": "Senior Solutions Engineer, Public Sector California Full-time \u00b7 Hybrid, Remote",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/c2VuaW9yLXNvbHV0aW9ucy1lbmdpbmVlci1wdWJsaWMtc2VjdG9y",
@@ -3638,7 +3638,7 @@
   "a664b24b562d8527": {
     "status": "dismissed",
     "first_seen": "2026-12-07",
-    "title": "Machine Learning & AI Engineer Mumbai Full-time · On-site",
+    "title": "Machine Learning & AI Engineer Mumbai Full-time \u00b7 On-site",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/bWFjaGluZS1sZWFybmluZy1haS1lbmdpbmVlci03MThtbm0",
@@ -3667,7 +3667,7 @@
   "9ca92c9baec1edbe": {
     "status": "dismissed",
     "first_seen": "2026-12-07",
-    "title": "Senior AI Solutions Consultant – Financial Crime",
+    "title": "Senior AI Solutions Consultant \u2013 Financial Crime",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3181?lang=en-us",
@@ -3677,7 +3677,7 @@
   "3caf9616d9465b9c": {
     "status": "new",
     "first_seen": "2026-12-07",
-    "title": "Senior AI Solutions Consultant – Financial Crime",
+    "title": "Senior AI Solutions Consultant \u2013 Financial Crime",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3181/job",
@@ -3725,7 +3725,7 @@
   "2b5b4d6650c9a193": {
     "status": "dismissed",
     "first_seen": "2026-12-07",
-    "title": "Software Engineer, Backend Maharashtra Full-time · On-site",
+    "title": "Software Engineer, Backend Maharashtra Full-time \u00b7 On-site",
     "company": "Flowmingo",
     "source": "flowmingo",
     "url": "https://talent.flowmingo.ai/jobs/c29mdHdhcmUtZW5naW5lZXItYmFja2VuZA",
@@ -4038,1198 +4038,10 @@
   "2592c9ad4e837213": {
     "status": "new",
     "first_seen": "2026-12-08",
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4920585101",
-    "last_seen": "2026-12-08"
-  },
-  "0872da9f0fa3c906": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Operations Manager:in B2B-SaaS (w/m/d) - Remote",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6a73f0e70794d0c2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Project Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f1f267b247c13367": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Analytics Engineer - Power Trading",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fa3ccd4463026693": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Construction Project Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b232f0b30e9e0b19": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Customer Success B2B SaaS (w/m/d) - Remote",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "cb89b3e85b6ef7f5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Contractor - Senior Project Controls Specialist (Scheduling)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "44d31cda39210ad8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Client Delivery Lead (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3a3bfa6449ed0c86": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Project Management - PM - PX",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f6b77f8144c90b3c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Client Delivery Lead - Billing or Accounting Experience (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "01d116ba9f9a6f72": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Client Data & Analytics Lead (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "076a2396d7f0ff2c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Solutions Engineer (Australia)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "60087e35c50860e7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Contract Specialist, Construction & Development",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f420b4c2fa732f70": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Procurement Manager - Federal",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d106d585bce45569": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Client Delivery Lead - GenerationFlex (w/f/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "49f4fd40e99375ec": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Project Site Administrator",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6ef7b54dc9c0de32": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "(Senior) Projektingenieur / Projektingenieurin (m/w/d) für New Energy Großprojekte - Raum Berlin- 1KOMMA5° Commercial, Industrial & Public Solutions",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b1fe2ee4474579d2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Manager (w/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3bce7b4d7b2caa64": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Project Manager - Solar PV & BESS",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "60f20767b2643126": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director, Business Development - Compute",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8eb7a2b1b94d82bc": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Operations Readiness Lead, Natural Gas",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b80f881bf9df625f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director of Energy Storage Modeling and Design",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d1ae64992e37dd70": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Director, PMO, Strategic Projects (Remote, US)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b8a85389f5d2f8c8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Project Delivery Lead",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "19556aac1312d5c0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "EPC Project Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "14de77cfb15b708b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Drinking Water Project Manager | Ownership Opportunity",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "45abf3d3253478e5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "(Senior) Client Enablement & Coaching Lead (f/m/d) - Dutch speaking",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5bcd75fc99bf12c5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Energy Engineer/Project Developer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "2ec97361d73c804b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Contracts Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6b82d46de08b7d35": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal Engineer, Balance of Plant Auxiliary Systems",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6308688c19031072": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Client Delivery Lead - GenerationFlex",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d79c59fdb935e829": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "(Senior) Product Engineer - App Growth (m/f/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "dfdb9b4c2ff9f714": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager Operations and Allocations",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "095d51a096b7160e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Development Partnerships Director",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4141c002debc6b32": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff / Principal / Director of Systems Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1b94395d33fb48f7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Forward Deployed Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3697cd5d01b60059": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Implementation Manager - German Speaking (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "640e76607a708350": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "GTM Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "db7b7417fcd693cb": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior / Staff Backend Engineer - HEMS Configuration (m/f/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9564be0fff35631e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Client Delivery Lead (Payments/Fintech Experience preferred)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "55b1d929e19080cd": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Manager – Hessen, NRW, Thüringen & Nordbayern (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1b8d0735a443e2b8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Specialist, Renewals & Growth",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8cf22dff4129430c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Supply Chain & Procurement Specialist (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "324fd6382ead7ea3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Repair Operations Planner",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0c24cd1ffdc39223": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Manager (H/F)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "139009f95aadb0d9": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technical Project Lead (all genders)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9ec51964d838195e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Manager - Utilities T&D",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "dd8063937d60f331": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Inside Sales Coordinator – Backoffice eMobility (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "79e9fc4efbcc5e82": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Strategic Initiatives Manager (Executive Office)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "373b76e893bb463b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Program Director - Grid Flexibility",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "044a37937cb10421": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Power Procurement Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ad64faa3721dac04": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Sales Manager (m/f/d) - Hamburg",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ddd552ab7914aa6a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Lead Field Performance Coordinator",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9d8bcd7f0c0c076c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "FP&A Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "372ae4f6e03d87e4": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Energy/Utility Data Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fca9cb1cf505a47f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Systems Engineer - Mission Definition",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "01e47e3980a347a1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Security Engineer: Infrastructure and Client Platform",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b1862e814a3236ec": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sourcing Lead",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "05fe0546ed60355b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "EV Field Service Engineer (North of France)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "15108c61e4bbd7fa": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Manager DACH (remotely from Germany)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "95bd8f068e01b843": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Consultant – Strengthening and Operationalization of the Tripartite Public-Private Dialogue and Investment Climate Reforms in Togo",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "63dc1041098050b3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Product Engineer, Data Products & UX - Contract",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0f779ef5a0ad07d5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Manager - Netherlands & Belgium (m/f/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e7e8e7d416b8d5b0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Energy Transition Champion (C&I)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e511f29fde896198": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director, Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ef7f06fe3c237c8b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Energy Markets Analyst, PJM",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "2a3e6c37520f4932": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Forward Deployed Product Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fc8bc4841ee59a46": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Strategic Partnership Specialist (Customer Care)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0a095d7f3bb0cf4a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Client Delivery Lead - Billing",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "13ac586a5f627476": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Praktikant:in Business Development (m/w/d) - CEO Office",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "68dc9d55e1c7ea42": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Analytics Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "616ee64e171a7dc1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Manager, Autonomy",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e70f8cf4556255c2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Sales Manager (m/f/d) - Düsseldorf",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0ddcfd9c085b9738": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Mechanical Design Engineer - Rapid Concept Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "72bbd75b71d9ad56": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "62815238386ed364": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior FP&A Manager – Interim (Temporary Assignment)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1ef0b91931147534": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Team Lead Customer Service & Sales Support (f/m/x)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0294fba3194bcf3d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Control Engineer IC&S Group Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5f2fcadfc00a97b8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Lead, Compute",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "192062a1030cc835": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Development Representative - Enterprise Fleets, North America",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "91120a460b5f1330": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior CAD Designer - Power Plant Systems",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "32de729a1a7488ed": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Development Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f962f663da21ef71": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Aircraft Maintenance Instructor (Contract)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e746ed65e53d1997": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Electrical Modeling Expert - Distribution (CYME)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "db951c68851512ee": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Product Manager, Network & Accounts",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5a71273a69d6191e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "PLM Analyst",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0926eb8032728b21": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal Systems and Data Architect",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "689eccb657c806f3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Project Financial Analyst",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b3eadc491bbd0709": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Energy Transition Solutions Associate (C&I)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e85f0dc3f4113021": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Operations & Maintenance (m/w/d) - 1KOMMA5° Commercial Solutions",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "eef7ce166ba7a019": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technical Operations Support",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ddb9b608ba67c7f3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technical Support Engineer (m/f/x)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "125435f6d5ae742b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Asset Manager - Battery Storage",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "09d8b567a2fcaed6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Werde Teil unseres Talent Pools - die Wärmewende braucht dich!",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "50a00abd110ddfaa": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Systems Engineer - Mission Performance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "77da7cd5a05a3b3c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a27778b52fe9779c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Solutions Architect II",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6a9be31ca00c9f52": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Authorised Person 132KV - 400KV",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a76774e37d2ed78b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Sales Manager (m/f/d) - Berlin",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5ab2bf36f805228b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Customer Success Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "300deda493cfe19a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal Talent Sourcer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "82288a4eb3a95acf": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Operations Readiness Lead, PV & BESS",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ee513862ef82ea70": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Electrical Power Systems Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4af9d777b1141b05": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "✨Incentive Operations and Automation Specialist (Contract)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fbb50134b6cb6f8a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Product Manager - APIs",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "966086c7a684bc88": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Development Representative",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f81715209d313c35": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Manager, Autonomy Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b70e45cad80edba3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "✨Senior Optimization Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "39d09a9e124393e5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Supervisor, Information Security",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "27e1010babd01e55": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Trainer Customer Care (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "dfad1f6012801e58": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Mechanical Engineer, Thermal-Fluid Systems",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6c3b31d5b0e52beb": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "CX Implementation Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "cc263099157a218e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Partnerships Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "831922b675460a96": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Manager of Regulatory Construction Oversight",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f43825905e1c63e1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Territory Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b01c4b3047b83e3b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Specialist Rechnungs- & Freigabemanagement (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "88318f6f9dda92a3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Wind Regional Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "60b4dc9e9f915ba1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Director, Customer Success",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4e5b57a328a3cca8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Development Representative (H/F)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4a4b36da066ec0ee": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Mechanical Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4036d34c79512e43": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Mid-Market Implementation Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c2f294db22eb7926": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Digital Designer (3Days/Week. 6M FTC)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9b32458066b0fe87": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Utility Integration Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8553379fe1fd6dd4": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "bccaa7d45dfaa68f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Engineer I - Civil Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f8fc1d4cef7dab0a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Partner Enablement Manager (all genders)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7d2211cf199d1874": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Candidate Engagement & Endorsements Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f9237df6e5505454": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Revenue Operations Lead",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a9627559572f28a6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Political Research Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8187253431d862fa": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Software Development (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a25d535e7554bb5e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Climate Success Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9eeca849952ea361": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Radar Algorithms Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f8a2f6898c35b197": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Commodity Derivatives Trader / Risk Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "8ba276ce685d76be": {
@@ -5241,141 +4053,6 @@
     "url": "https://careers.bv.com/job/Calgary-Hexagon-SmartPlant-3D-%28S3D%29-Lead-Administrator-Canada-AB/1463215933/",
     "last_seen": "2026-12-08"
   },
-  "03ef92cc8f52946d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Recruiter - Supply Chain & Manufacturing",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7952b0ba37fb847a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "IC&S Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0065f23b2cbeea71": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Sales Manager (m/f/d) - München",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "91cb7e5dfa878f21": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0f8a96345f906878": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Electrical Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "cb02526501eff5d2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Service Pipeline Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "08da61c6f6b7ac1a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Sales and Service Engineer (Midlands)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fc08be0ad609d295": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Service Technician / Mechanics",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "13b439a7cdbc7934": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Python Backend Engineer (m/f/x)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f2487a6203fe0eaf": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "✨Power Systems Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "355eb6f1cefb8560": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Account Manager – En-Route (Site/Liegenschafts-Management) (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "82083640d9aa5820": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Hardware Product Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "2952f99f4e379cf9": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Electrical Controls and Communications Systems Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "df4254edc59ab004": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Group Accounting Specialist (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "543d9b9b903a7347": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Founding Senior Account Executive - Embedded Energy",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "77b4ea67f9994de0": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -5383,195 +4060,6 @@
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
-  },
-  "f7570d547e88015e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff Designer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "99372fbf94078c1c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director, FP&A",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "efee498821b30c30": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Junior Performance Analyst (all gender)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6f86c2e1b222d24e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Junior Sales Enablement Manager (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "58810ce93bd18776": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Manager, IT Governance Risk & Compliance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f5beecfcb79d4e8f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "VP, Industry Coverage & Advisory (Distributed Generation)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "36d8309c6be0107f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Enterprise Systems Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "40ba0ea298894eb9": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal, Tax & Advisory Partnerships",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "468340e04ecea8d0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Flight Control Law Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "378a057007c11aac": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Manager – RESolve EMS",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "69317c9629ec734b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Enterprise Sales Executive – Energy Management Systems (EMS)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "cc7910c065f001a6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Guidance Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4568530edadff58e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff Global Supply Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9ef13be57a8874b7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Solar Electrician",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0b38d86559f4f40d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director Commercial Enterprise Sales",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "11ef27bf5ba5bb84": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sustainability Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "68736c8b5ff801ba": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Key Account Manager - Benelux",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "564920b12d1689cc": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Software Engineer I and II - Client Engineering - Remote within Australia",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6f38a98063e34ed1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Land Acquisition Director",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4b9a34f57009ebcf": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Channel Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "84d972a07e60e39c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Network Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "575f35792461c8ae": {
@@ -5583,258 +4071,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4942025101",
     "last_seen": "2026-12-08"
   },
-  "e720be38b69a1771": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Enablement Specialist (f/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e7f98a6c9e64ebde": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Solutions Architect I, Pre-Sales - UK Defence & Intelligence",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ad6c92a026b43206": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Manager (Motor Finance)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c4fcec43e014c8ad": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager Impact and Intelligence",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3fabadaef223280d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "OEM Account Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "562173ba1d42b8fa": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Operations & Maintenance Senior Authorised Person (SAP)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4296319f50164d3e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Agronomy Manager - MN, ND, SD",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1bc1d4e8a0a406e8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal Nuclear Licensing Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "800a4e49b35e513d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Performance Engineer (all genders)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "df047117fd0d6f0f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Country Manager - UK",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "412b1ce5af26cb2c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Supplier Quality Engineer - Interior",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5929c65d2258d451": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. FPGA Engineer, Certification",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "22b7eaf7a8c099eb": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Development Representative (BDR) (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0aece4ea65e3ffe0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Software Engineer — Maritime Optimization",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "282a17522edea1c2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Program Officer / Senior Program Officer, Forest Carbon",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8fc60cd9d9c1f369": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Power Electronics Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5f59f8a540bca8f8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Data Engineer, C&I",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1b63d3bcb636bd16": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "VP of Product",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0ea7bd782347b7ce": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Fellow, Texas Climate Policy (Executive Branch) - Contract",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8993680ced2674e8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Capital Account Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "89972bc7a5d40f5b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "AI Forward Deployment Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c4ca4a9fce150b7a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior B2B Marketing Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8366ef4381882f46": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Financial Services Specialist (m/w/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "17b696c9b643dd0c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sales Retention Representative",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "99c721fd95c0b3d7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Mission Operations Training Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f310cb418bb5e9d6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Specialist Sr, Commercial Operations",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6fe428cdd1f0dac2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Working Student Software Engineer - App Growth (m/f/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d8990334c31f6199": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Displays Software Engineer, C/C++",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "bbaf23056ac6ca64": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -5844,15 +4080,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4913315101",
     "last_seen": "2026-12-08"
   },
-  "2f0d2ba622cb0503": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Carbon Accountant - Contract Position",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "8c1b3e9facd44b1e": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -5860,33 +4087,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4926728101",
-    "last_seen": "2026-12-08"
-  },
-  "d865b9cdc833036b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Build Software Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "21ee93d104f667d3": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Mid-level Software Engineer (Backend - Python/Django)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7db2d821658e9425": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Defence Sales - Germany",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "92a72fd117add635": {
@@ -5907,168 +4107,6 @@
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3227?lang=en-us",
     "last_seen": "2026-12-08"
   },
-  "d28d517323aacb4c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Executive – Partner Management",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "8effea127484329e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Global Head, Commercialization",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "428fe8730beaf81b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Telecommunication Design Engineer - Remote",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "6b9e2e2ee1559208": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff Software Engineer, Growth",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "fb16b69b06ae2526": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Security Engineer II",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "76a081c1d62a5a8c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "People Operations Associate",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3c00f89d419b97ae": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Environmental Scientist / Geologist / Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "059acdb63329feca": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Account Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5441519be136f7de": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Flight Software Verification Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "09a0c6bc82044bb8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Crop Advisor",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "bf8860da1daaf383": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager, Software Engineering",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "49b988c88c639d28": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Support Manager im Bereich Mieterstrom (m/w/d) - Remote",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a02595f0ef1d636e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Flight Software Verification Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e1f86e1d2f2ee565": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Account Executive (Benelux)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "033ef01280f84555": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Mechanical Designer III",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "75eb3451f9d069d9": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Company Secretary (Part-Time)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ac9cf963e26b4549": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Systems Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f28c446c8d0802e4": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Software Engineer, Communication Systems",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "b6ad729b3d9e87ff": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6078,55 +4116,10 @@
     "url": "https://kaninenergy.com/analyst-associate/",
     "last_seen": "2026-12-08"
   },
-  "ecd617ac337ff4a4": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Telecommunication Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c785c723d884d380": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr Manager, Supplied Equipment Group - I&C",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e72ad6cb7bb7a800": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "US Delivery Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "986e449927075fed": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Associate, Cooling - Buildings Program",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "20ab07c030825404": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Systems Architect",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "7b89425c25258e80": {
     "status": "new",
     "first_seen": "2026-12-08",
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4959436101",
@@ -6135,7 +4128,7 @@
   "72034b64b8fae1ee": {
     "status": "new",
     "first_seen": "2026-12-08",
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4959438101",
@@ -6144,7 +4137,7 @@
   "f9cd36f0c1265544": {
     "status": "new",
     "first_seen": "2026-12-08",
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4959437101",
@@ -6153,37 +4146,10 @@
   "078abca28e521e3e": {
     "status": "new",
     "first_seen": "2026-12-08",
-    "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
+    "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4959439101",
-    "last_seen": "2026-12-08"
-  },
-  "43ba6de9498bdc65": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Software Engineer, Platform",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1292083138ebcbdd": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director, Corporate Sustainability Client Services",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "1f9b0f8699cf2543": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technician Sr,Field Service",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "356db04333c34a59": {
@@ -6204,15 +4170,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5046981101",
     "last_seen": "2026-12-08"
   },
-  "29ba0756a9264239": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Business Systems Analyst",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "456a8502707e413a": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6231,24 +4188,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5011556101",
     "last_seen": "2026-12-08"
   },
-  "580b9ca0bef6c8cc": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Software Engineer, Mission Systems",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7c2a486487c9224b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Regional Sales Manager Eastern Europe",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "7ac9517c162cb6b9": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6256,51 +4195,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5048877101",
-    "last_seen": "2026-12-08"
-  },
-  "206e79241d4ad751": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "VP, Industry Coverage & Advisory (Mid-market IPPs)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ad15f0fa8d7ce3ab": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "EHS Manager (Environment, Health and Safety)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "dbc15b4873f8c2a6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Systems Safety Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0cd9d21599614c0e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Accounting Manager, Debt &Corporate",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7bb20622f4827434": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Jira Administrator",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "37975cdb69d27b37": {
@@ -6312,87 +4206,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4943699101",
     "last_seen": "2026-12-08"
   },
-  "45c6bddeaaee4af2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager, Acquisitions",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e54c81b0666c0f58": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Flight Navigation Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "934fb6c91f3b88a5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Business Finance O&M, Services - Northern Europe",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "27198152d2529223": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Executive Institutionelle Investoren (w/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "7bf8cad220959417": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Principal, Enterprise Data Governance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b869dd68aae233ca": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Channel Sales Manager - UV Disinfection (West)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "0ea64818283ea8c1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Security Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c9308736f7cbbb12": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr Robotics Software Manager, Perception",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d123a3e982e00e1c": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. FPGA Verification Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "a03b5afb09cc409d": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6400,24 +4213,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4913079101",
-    "last_seen": "2026-12-08"
-  },
-  "da8bfedda9bfb736": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Inside Sales Representative",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b747f21225bdba0f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Regional Sales Manager - Southern Indiana",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "9821c636e27b55d8": {
@@ -6429,24 +4224,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5039749101",
     "last_seen": "2026-12-08"
   },
-  "2f675e28a7134ad8": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "88e52e544e412353": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "AI Perception Engineer II",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "91707f7b492dacd6": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6454,24 +4231,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5056495101",
-    "last_seen": "2026-12-08"
-  },
-  "e37ad58d1ee1232b": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Executive Assistant",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f4620a0bfa773452": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Lead Field Service Technician - Amazon SLC2 -West Jordan, UT",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "41fc2bb0bf12efd0": {
@@ -6501,24 +4260,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4949946101",
     "last_seen": "2026-12-08"
   },
-  "421d7847f2e3be93": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Financial Systems Analyst",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "c4ba2b4af264d8c2": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Building Automation Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "8870e831ff9c6c03": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6526,24 +4267,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5036203101",
-    "last_seen": "2026-12-08"
-  },
-  "be517af9b5bff75f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Interested? Don't see the vacancy yet? Apply here!",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9060eeee09d640f7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technischer Planer (m/w/d) Wärmepumpe - 1KOMMA5° Handwerk - Remote",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "8791ebdee98b2338": {
@@ -6555,24 +4278,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5037265101",
     "last_seen": "2026-12-08"
   },
-  "817db0693dcddf91": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "HR Manager - India",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a711746c69e9f2d6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Escalations Expert",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "d1fa6c435875e13f": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6580,51 +4285,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5060214101",
-    "last_seen": "2026-12-08"
-  },
-  "4910bf88636d567a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager, Design Assurance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ff903a250f971f82": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Commercial Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "389449e4ba81d240": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. FPGA Verification Engineer, Radar",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "515a11e820f52324": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Service Technician",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "731f91ad4220c562": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Executive (w/m/d)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "bf55e8dcf48d8de8": {
@@ -6654,33 +4314,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5026825101",
     "last_seen": "2026-12-08"
   },
-  "3efe6e2d34ce68fc": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Account Executive (DACH)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f85362c8d50c1715": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Administrative Assistant",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ad52bb53ac364a54": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Licensing & Compliance Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "d2420ee2ed240012": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6697,15 +4330,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5029120101",
-    "last_seen": "2026-12-08"
-  },
-  "57b4e271bb41a7ab": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Lead Software Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "f97f6cda0c7477ec": {
@@ -6726,60 +4350,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4997284101",
     "last_seen": "2026-12-08"
   },
-  "fdc28739826b8b8f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Principal, Industry Coverage & Advisory (Utilities/Transmission/Nuclear)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "13e809f1d0c25af5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Logistics Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d232423bcd681d32": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Electro-Mechanical Technician",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "916e55646d7e3c04": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Services Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "57c911e589e87cca": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Junior Sales Enablement Manager",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "101d7583080532ab": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Flight Software Verification Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "cefd74c460ef3f91": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6787,15 +4357,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4997889101",
-    "last_seen": "2026-12-08"
-  },
-  "0426295ed3965791": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director, Data & AI",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "a96901d5ef91d5c5": {
@@ -6807,33 +4368,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5026829101",
     "last_seen": "2026-12-08"
   },
-  "6feccea66e31111a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Cyber Defence Engineer I",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a47e4868ddfc41c9": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager, SEC Reporting & Technical Accounting",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "aee3e0d79873f1c5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Head of Marketing",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "7909f359ee10f181": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6841,15 +4375,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5013885101",
-    "last_seen": "2026-12-08"
-  },
-  "89e6be8f82b413c0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. FPGA Design Engineer, Radar",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "9ab6e679e8504909": {
@@ -6870,15 +4395,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4957202101",
     "last_seen": "2026-12-08"
   },
-  "6b870279c9238e2f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Environmental Health and Safety (EHS) Team Member",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "47f5a3a0ccb2b7b9": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6897,24 +4413,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5015526101",
     "last_seen": "2026-12-08"
   },
-  "c63af6aac641a37f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Software Engineer, AI Platform",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "e74909725267dabd": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Executive (H/F)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "4a40f431a63329d6": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -6922,33 +4420,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5034983101",
-    "last_seen": "2026-12-08"
-  },
-  "9c5da55e9450ce91": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Analyst, International Trade Compliance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d0ad26124415db7a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "TEST Senior Purchaser",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "3ca50181fddafb89": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Tech Support Specialist I (Spanish Bilingual)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "87f43b2773f4d8e4": {
@@ -6969,42 +4440,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5021114101",
     "last_seen": "2026-12-08"
   },
-  "7d38565868ac7f8e": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Vice President - Military Housing",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "bb861371feef57ff": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Assurance Climate Risk Consultant - Remote - Worldwide",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "f377e58e56b8e86f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Social Media Marketing Specialist (Brazil Only)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "9991cb8557dcaa98": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Staff Accountant",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "8fafe1a4b4cd2447": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7012,42 +4447,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5020904101",
-    "last_seen": "2026-12-08"
-  },
-  "9d4a5bfa44749ba5": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Director of Product, Shopper",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "5d6a7085b2a2dfde": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "UK Field sales",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "12e0e7ff8b8d4c23": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Customer Success Manager, Public Sector - Atlanta, GA",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "a15c99d7bf47fc27": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Software Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "3fb70919dd25a52e": {
@@ -7059,24 +4458,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5037088101",
     "last_seen": "2026-12-08"
   },
-  "52d401a7e49aa10f": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Manager, Regulatory Compliance",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "98b068a44c806dc0": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior AI Perception Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "fb68864765564fb9": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7084,15 +4465,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4986781101",
-    "last_seen": "2026-12-08"
-  },
-  "97a3c5dece8921b6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Technical Support Associate - HVAC/R",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "5983d49bdd09e0e8": {
@@ -7122,15 +4494,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5034372101",
     "last_seen": "2026-12-08"
   },
-  "72d4b7bb524a8468": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Government Affairs Fellowship",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "a273af7a590788c8": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7138,33 +4501,6 @@
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-08"
-  },
-  "80c129906496a8b1": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Account Executive",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "11b30790ce3d6d91": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Air Quality Permitting Specialist",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "50992e6e93e20fe6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Field Service Commissioning Technician - CT",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   },
   "3614364cb26eeaa5": {
@@ -7185,24 +4521,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5036204101",
     "last_seen": "2026-12-08"
   },
-  "0a28882daece0900": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Service Excellence HVAC/R Lead Technician (Helena, MT)",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "ed1e5ec6ee1c72b7": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Software Engineer, AI Transformation",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "2a5613b4a5b203e8": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7221,15 +4539,6 @@
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3248?lang=en-us",
     "last_seen": "2026-12-08"
   },
-  "8d5b65ca2ccf7f0d": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "DDC Controls Technician Intern",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "f855f8348a446108": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7239,42 +4548,6 @@
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4971045101",
     "last_seen": "2026-12-08"
   },
-  "2e6479c2949d449a": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Account Executive",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "d09af4de16729505": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Flight Software Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "4e5dbc5de903ba01": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Driver Technician",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
-  "b8c92fd4dc3616b6": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Sr. Simulation Software Engineer",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
-    "last_seen": "2026-12-08"
-  },
   "33795601f8389435": {
     "status": "new",
     "first_seen": "2026-12-08",
@@ -7282,15 +4555,6 @@
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5046777101",
-    "last_seen": "2026-12-08"
-  },
-  "9c4b999c49b99f96": {
-    "status": "new",
-    "first_seen": "2026-12-08",
-    "title": "Senior Enterprise SaaS Sales Executive",
-    "company": "Climate Tech List",
-    "source": "climate_tech_list",
-    "url": "https://www.climatetechlist.com/jobs?remote=remote-only",
     "last_seen": "2026-12-08"
   }
 }

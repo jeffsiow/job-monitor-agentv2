@@ -97,6 +97,7 @@ sources:
     company: "Climate Tech List"
     company_from_posting: true
     max_age_days: 14   # uses the "Date first listed" column
+    date_format: "%d/%m/%Y"   # the Airtable view shows day/month/year
     # `require` re-checks each row against the filter, in case the embed ignores the URL's filter
     urls:
       - url: "https://www.climatetechlist.com/jobs?remote=remote-only"
