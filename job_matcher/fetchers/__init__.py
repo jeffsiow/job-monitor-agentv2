@@ -1,6 +1,7 @@
 """Fetcher registry. Add a new source type by writing a function(cfg, session=None) -> [job, ...] and listing it here."""
 import re
 
+from .airtable import fetch_airtable_embed
 from .boards import fetch_bamboohr, fetch_greenhouse, fetch_wordpress_json, fetch_workable
 from .generic import fetch_playwright_generic
 from .peoplesoft import fetch_peoplesoft_iframe
@@ -11,6 +12,7 @@ TYPE_HANDLERS = {
     "playwright": fetch_playwright_generic,
     "bamboohr": fetch_bamboohr,
     "greenhouse": fetch_greenhouse,
+    "airtable_embed": fetch_airtable_embed,
     "workable": fetch_workable,
     "wordpress_json": fetch_wordpress_json,
     "psft_iframe": fetch_peoplesoft_iframe,

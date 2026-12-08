@@ -256,3 +256,29 @@ def fetch_playwright_generic(cfg, session=None):
         for t, h in debug_samples:
             print("    " + t + " | " + h)
     return jobs
+
+
+REMOVE_HIDDEN_JS = """() => {
+  for (const el of Array.from(document.body.querySelectorAll('*'))) {
+    if (!el.isConnected) continue;
+    const st = getComputedStyle(el);
+    if (st.display === 'none' || st.visibility === 'hidden' || el.hidden) el.remove();
+  }
+  return document.documentElement.outerHTML;
+}"""
+
+
+def render_visible_html(url, extra_wait=3):
+    """HTML of the page as a visitor sees it: loaded in a browser, with hidden elements removed.
+    CMS pages (Elementor etc.) often keep closed/draft roles in the markup but hide them."""
+    from playwright.sync_api import sync_playwright  # lazy import
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        try:
+            page = browser.new_page(user_agent=USER_AGENT)
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            time.sleep(extra_wait)
+            return page.evaluate(REMOVE_HIDDEN_JS)
+        finally:
+            browser.close()

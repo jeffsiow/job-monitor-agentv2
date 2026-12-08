@@ -148,7 +148,8 @@ def fetch_wordpress_json(cfg, session=None):
     """cfg: base_url (site root), page_slug (default 'careers').
 
     Tries the WordPress REST API first; if that is blocked or returns something that is not JSON
-    (security plugins often do this), falls back to reading the public careers page HTML."""
+    (security plugins often do this), falls back to reading the public careers page HTML.
+    Set render: true to load the page in a browser and keep only visible roles."""
     require(cfg, "name", "base_url")
     company = cfg.get("company", cfg["name"])
     base = cfg["base_url"].rstrip("/")
@@ -157,6 +158,16 @@ def fetch_wordpress_json(cfg, session=None):
     structured = bool(location_text)
     page_url = base + "/" + slug + "/"
     jobs, seen = [], set()
+
+    if cfg.get("render"):
+        # Only what a visitor can see: the REST copy of the page can include roles that are hidden or stale.
+        from .generic import render_visible_html
+        for title, url, blurb in parse_careers_links(render_visible_html(page_url), page_url):
+            if title.lower() not in seen:
+                seen.add(title.lower())
+                jobs.append(make_job(cfg, title, url, company, location_text, structured=structured, description=blurb))
+        print("[INFO] " + cfg["name"] + ": Found " + str(len(jobs)) + " postings (rendered page).")
+        return jobs
 
     content = None
     try:

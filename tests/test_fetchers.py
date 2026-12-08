@@ -160,6 +160,20 @@ class Greenhouse(unittest.TestCase):
         self.assertIn("board", fetch_source({"name": "c", "type": "greenhouse"})[1])
 
 
+class Airtable(unittest.TestCase):
+    def test_rows_to_jobs(self):
+        from job_matcher.fetchers.airtable import parse_airtable_rows
+        headers = ["Job Title", "Company", "Location", "Remote", "Apply"]
+        rows = [[("Senior Project Manager", []), ("Acme Geothermal", []), ("Calgary, AB", []), ("Onsite", []), ("Apply", ["https://boards.greenhouse.io/acme/jobs/1"])],
+                [("Senior Project Manager", []), ("Acme Geothermal", []), ("Calgary, AB", []), ("Onsite", []), ("Apply", ["https://boards.greenhouse.io/acme/jobs/1"])],
+                [("Remote", []), ("X", []), ("", []), ("", []), ("", [])]]
+        jobs = parse_airtable_rows(headers, rows, {"name": "ctl", "company": "Climate Tech List", "company_from_posting": True}, "https://www.climatetechlist.com/jobs")
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["company"], "Acme Geothermal")
+        self.assertEqual(jobs[0]["url"], "https://boards.greenhouse.io/acme/jobs/1")
+        self.assertTrue(jobs[0]["location_structured"])
+
+
 class SourceCleanup(unittest.TestCase):
     def test_icims_double_links_collapse(self):
         from job_matcher.fetchers import dedupe_within_source

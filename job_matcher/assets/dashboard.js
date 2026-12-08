@@ -45,9 +45,17 @@ function clearBrowserData() {
 
 window.onload = function() {
   const savedToken = localStorage.getItem(STORAGE_TOKEN_KEY);
-  const savedRepo = localStorage.getItem(STORAGE_REPO_KEY);
+  const repoInput = document.getElementById('ghRepoInput');
+  // The page's own repo (from config.yaml) wins over whatever an older dashboard saved: all project
+  // pages of one GitHub account share an origin, hence share localStorage, so a stale value from a
+  // previous repo would otherwise make every sync hit the wrong repository.
+  const configuredRepo = repoInput.defaultValue.trim();
+  const savedRepo = configuredRepo || localStorage.getItem(STORAGE_REPO_KEY);
   if (savedToken) document.getElementById('ghTokenInput').value = savedToken;
-  if (savedRepo) document.getElementById('ghRepoInput').value = savedRepo;
+  if (savedRepo) {
+    repoInput.value = savedRepo;
+    localStorage.setItem(STORAGE_REPO_KEY, savedRepo);
+  }
 
   const pending = loadPending();
   Object.keys(pending).forEach(function(jobId) {
@@ -124,7 +132,7 @@ async function syncNow() {
       const getResp = await fetch(readUrl, {
         headers: { "Authorization": "Bearer " + token, "Accept": "application/vnd.github.v3+json" }
       });
-      if (!getResp.ok) throw new Error("GitHub read failed: " + getResp.statusText);
+      if (!getResp.ok) throw await githubError("GitHub read failed", getResp);
       const fileData = await getResp.json();
       const rawJson = decodeURIComponent(escape(atob(fileData.content)));
       const cacheObj = JSON.parse(rawJson);
@@ -149,7 +157,7 @@ async function syncNow() {
       if (putResp.status === 409 && attempt === 0) {
         continue;
       }
-      if (!putResp.ok) throw new Error("GitHub write failed: " + putResp.statusText);
+      if (!putResp.ok) throw await githubError("GitHub write failed", putResp);
 
       savePending({});
       syncBtn.innerText = 'Synced \u2713';
@@ -165,6 +173,16 @@ async function syncNow() {
   alert("Sync failed after retry (repo changed twice). Try again.");
   syncBtn.disabled = false;
   syncBtn.innerText = 'Sync Now';
+}
+
+async function githubError(prefix, resp) {
+  let detail = "";
+  try { detail = (await resp.json()).message || ""; } catch (e) { /* body was not JSON */ }
+  let hint = "";
+  if (resp.status === 404) hint = " (check the repo name, and that your token has access to this repo with Contents: read & write)";
+  if (resp.status === 401) hint = " (the token is invalid or expired)";
+  if (resp.status === 403) hint = " (the token lacks write access, or you are rate limited)";
+  return new Error(prefix + ": HTTP " + resp.status + (detail ? " - " + detail : "") + hint);
 }
 
 function sortTable(colIndex, type) {
