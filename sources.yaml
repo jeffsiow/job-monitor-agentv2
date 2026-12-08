@@ -85,15 +85,6 @@ sources:
     extra_wait_seconds: 6
     scan_frames: true
 
-  - name: hexagon
-    type: playwright
-    company: "Hexagon"
-    # hexagon.com renders its own job list client-side (filters are in the URL hash)
-    url: "https://hexagon.com/company/careers/job-listings#jl_country=Canada&nearme=1&jl_e=0"
-    wait_until: networkidle
-    extra_wait_seconds: 10
-
-  # --- Kept from before ---
   - name: black_veatch
     type: playwright
     company: "Black & Veatch"
@@ -102,16 +93,19 @@ sources:
       - "https://careers.bv.com/search/?createNewAlert=false&q=project+manager&locationsearch=canada&optionsFacetsDD_customfield3=&optionsFacetsDD_customfield5="
 
   - name: climate_tech_list
-    type: playwright
+    type: airtable_embed          # jobs live in an Airtable view embedded in the page
     company: "Climate Tech List"
     company_from_posting: true
-    url: "https://www.climatetechlist.com/jobs?location=calgary"
+    urls:
+      - "https://www.climatetechlist.com/jobs?remote=remote-only"
+      - "https://www.climatetechlist.com/jobs?location=calgary&remote=onsite-only"
 
   - name: kanin_energy
     type: wordpress_json
     company: "Kanin Energy"
     base_url: "https://kaninenergy.com"
     page_slug: careers
+    render: true   # keep only roles visible on the live page
     location_text: "Calgary"
 
   - name: city_of_calgary
