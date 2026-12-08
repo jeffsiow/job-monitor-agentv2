@@ -45,6 +45,30 @@ class Workday(unittest.TestCase):
         self.assertEqual(len(jobs), 2)
         self.assertEqual(sleep.call_count, 2)
 
+    def test_429_falls_back_to_browser(self):
+        from unittest import mock
+        calls = []
+
+        class FakeBrowser:
+            def __init__(self, landing_url):
+                calls.append(("open", landing_url))
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *exc):
+                calls.append(("close",))
+
+            def post(self, url, payload):
+                calls.append(("post", payload["offset"]))
+                return 200, workday_page(payload["offset"], 2, total=2)
+
+        with mock.patch("job_matcher.fetchers.base.time.sleep"):
+            jobs = fetch_workday(self.CFG, session=FakeSession(default=FakeResponse(status=429)), browser_factory=FakeBrowser)
+        self.assertEqual(len(jobs), 2)
+        self.assertEqual(calls[0], ("open", "https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers"))
+        self.assertEqual(calls[-1], ("close",))
+
     def test_persistent_429_surfaces_as_failure(self):
         from unittest import mock
         with mock.patch("job_matcher.fetchers.base.time.sleep"):
