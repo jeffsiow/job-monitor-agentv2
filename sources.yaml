@@ -96,9 +96,12 @@ sources:
     type: airtable_embed          # jobs live in an Airtable view embedded in the page
     company: "Climate Tech List"
     company_from_posting: true
+    # `require` re-checks each row against the filter, in case the embed ignores the URL's filter
     urls:
-      - "https://www.climatetechlist.com/jobs?remote=remote-only"
-      - "https://www.climatetechlist.com/jobs?location=calgary&remote=onsite-only"
+      - url: "https://www.climatetechlist.com/jobs?remote=remote-only"
+        require: {"Remote": "remote"}
+      - url: "https://www.climatetechlist.com/jobs?location=calgary&remote=onsite-only"
+        require: {"Job Location|City|Location": "calgary", "Remote": "onsite"}
 
   - name: kanin_energy
     type: wordpress_json
