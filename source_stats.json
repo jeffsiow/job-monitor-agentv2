@@ -1,35 +1,35 @@
 {
   "aveva": {
     "count": 4,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "cognite": {
-    "count": 55,
-    "updated": "2026-12-14"
+    "count": 57,
+    "updated": "2026-12-15"
   },
   "symphonyai": {
     "count": 10,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "sight_machine": {
     "count": 1,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "flowmingo": {
     "count": 3,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "apex_systems": {
-    "count": 13,
-    "updated": "2026-12-14"
+    "count": 12,
+    "updated": "2026-12-15"
   },
   "autodesk": {
     "count": 1,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "black_veatch": {
     "count": 84,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "climate_tech_list": {
     "count": 304,
@@ -37,18 +37,18 @@
   },
   "kanin_energy": {
     "count": 1,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "city_of_calgary": {
-    "count": 26,
-    "updated": "2026-12-14"
+    "count": 28,
+    "updated": "2026-12-15"
   },
   "eavor": {
     "count": 0,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "seeq": {
     "count": 10,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   }
 }
