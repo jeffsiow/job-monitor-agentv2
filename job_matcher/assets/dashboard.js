@@ -16,13 +16,21 @@ function savePending(pending) {
   updatePendingBadge();
 }
 
+let syncing = false;
+
 function updatePendingBadge() {
   const pending = loadPending();
   const count = Object.keys(pending).length;
   const badge = document.getElementById('pendingCount');
   const syncBtn = document.getElementById('syncBtn');
   if (badge) badge.innerText = count;
-  if (syncBtn) syncBtn.style.display = count > 0 ? 'inline-block' : 'none';
+  if (syncBtn) {
+    syncBtn.style.display = count > 0 ? 'inline-block' : 'none';
+    if (!syncing) {  // a finished sync must not leave the button disabled / saying "Synced" for the next batch
+      syncBtn.disabled = false;
+      syncBtn.innerText = 'Sync Now';
+    }
+  }
 }
 
 function setGithubConfig() {
@@ -120,6 +128,8 @@ async function syncNow() {
   const jobIds = Object.keys(pending);
   if (jobIds.length === 0) return;
 
+  if (syncing) return;
+  syncing = true;
   const syncBtn = document.getElementById('syncBtn');
   syncBtn.disabled = true;
   syncBtn.innerText = 'Syncing...';
@@ -129,7 +139,10 @@ async function syncNow() {
 
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const getResp = await fetch(readUrl, {
+      // no-store + a unique query: the browser (and GitHub's 60s cache) must not hand back an old file SHA,
+      // or the write below is rejected with 409 "does not match".
+      const getResp = await fetch(readUrl + (readUrl.includes('?') ? '&' : '?') + '_=' + Date.now(), {
+        cache: "no-store",
         headers: { "Authorization": "Bearer " + token, "Accept": "application/vnd.github.v3+json" }
       });
       if (!getResp.ok) throw await githubError("GitHub read failed", getResp);
@@ -159,17 +172,21 @@ async function syncNow() {
       }
       if (!putResp.ok) throw await githubError("GitHub write failed", putResp);
 
+      syncing = false;
       savePending({});
+      syncBtn.disabled = false;
       syncBtn.innerText = 'Synced \u2713';
       setTimeout(updatePendingBadge, 1500);
       return;
     } catch (e) {
+      syncing = false;
       alert("Sync failed: " + e.message + ". Your changes are still saved in this browser -- try Sync again.");
       syncBtn.disabled = false;
       syncBtn.innerText = 'Sync Now';
       return;
     }
   }
+  syncing = false;
   alert("Sync failed after retry (repo changed twice). Try again.");
   syncBtn.disabled = false;
   syncBtn.innerText = 'Sync Now';
