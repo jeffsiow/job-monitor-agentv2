@@ -17,6 +17,10 @@ DEFAULTS = {
         "remote_excluded_regions": [
             "united states", "usa", "u.s.", "us only", "emea", "apac", "europe", "uk", "india", "latam",
         ],
+        # true = drop postings located outside Canada/the US entirely (see regions.py); extra terms optional.
+        "exclude_outside_canada_us": False,
+        "exclude_extra": [],
+        "keep_extra": [],
         # Multiplier applied to the final score.
         "factors": {"match": 1.0, "weak": 0.95, "unknown": 0.9, "mismatch": 0.4},
     },

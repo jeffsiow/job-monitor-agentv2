@@ -3,6 +3,10 @@
 # set location.match for your own area.
 
 location:
+  # true = drop postings outside Canada and the US entirely (Europe, India, Mexico ...), not just score them lower.
+  exclude_outside_canada_us: false
+  # exclude_extra: ["some place"]   # more places to drop
+  # keep_extra: ["some place"]      # text that always keeps a posting
   # Text that means "fine for me" (whole-word, case-insensitive).
   match: [your city, your province or state, remote, work from home, telecommute, distributed]
   # Country-only text ("Canada") is a weak signal.

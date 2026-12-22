@@ -12,6 +12,7 @@ from .embeddings import build_embedder
 from .enrich import enrich_descriptions
 from .fetchers import fetch_source
 from .health import evaluate_sources, load_stats
+from .regions import outside_canada_us
 from .scoring import job_location_class, score_jobs
 
 
@@ -66,6 +67,16 @@ def run(paths=None, cfg=None, fetch=fetch_source, embedder=None):
             seen.add(job["id"])
             unique.append(job)
     print("[INFO] Total postings before de-dup: " + str(len(all_jobs)) + ", after de-dup: " + str(len(unique)))
+
+    if cfg["location"].get("exclude_outside_canada_us"):
+        kept, dropped = [], []
+        for job in unique:
+            keep_anyway = cache.get(job["id"], {}).get("status") in ("interested", "applied")
+            (dropped if outside_canada_us(job, cfg["location"]) and not keep_anyway else kept).append(job)
+        if dropped:
+            print("[INFO] Dropped " + str(len(dropped)) + " postings outside Canada/US, e.g. "
+                  + "; ".join(j["title"][:35] + " (" + (j.get("location_text") or "")[:25] + ")" for j in dropped[:4]))
+        unique = kept
 
     health, new_stats = evaluate_sources(counts, errors, load_stats(paths.source_stats))
     for h in health:

@@ -100,3 +100,20 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OutsideRegionFilter(unittest.TestCase):
+    CFG = {"exclude_outside_canada_us": True}
+
+    def test_drops_and_keeps(self):
+        from job_matcher.regions import outside_canada_us
+        mk = lambda title, loc="": {"title": title, "location_text": loc}
+        drop = [mk("PM", "Bangalore, India"), mk("PM", "Remote - Europe"), mk("PM", "Norway (remote)"),
+                mk("Machine Learning Engineer Mumbai Full-time"), mk("PM", "Germany")]
+        keep = [mk("PM", "Calgary, AB"), mk("PM", "Albuquerque, New Mexico"), mk("PM", "London, ON, Canada"),
+                mk("PM", "USA (remote)"), mk("PM", "Calgary or London, UK"), mk("PM", ""), mk("Indiana Plant Manager", "Indiana")]
+        for j in drop:
+            self.assertTrue(outside_canada_us(j, self.CFG), j)
+        for j in keep:
+            self.assertFalse(outside_canada_us(j, self.CFG), j)
+        self.assertFalse(outside_canada_us(drop[0], {}))  # off by default
