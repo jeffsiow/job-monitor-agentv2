@@ -2,6 +2,7 @@ let currentTab = 'new';
 const STORAGE_TOKEN_KEY = 'gh_pat';
 const STORAGE_REPO_KEY = 'gh_repo';
 const STORAGE_PENDING_KEY = 'gh_pending_changes';
+const STORAGE_SYNCED_KEY = 'gh_synced_changes';  // saved to GitHub, but this page's HTML predates them
 
 function loadPending() {
   try {
@@ -9,6 +10,21 @@ function loadPending() {
   } catch (e) {
     return {};
   }
+}
+
+function loadSynced() {
+  // Statuses are baked into this page when the daily run builds it, so a change synced to GitHub only shows
+  // up in the HTML after the next run. Until then, remember it here and re-apply it on load. Entries older
+  // than this page's build are already in the HTML and are dropped.
+  let all = {};
+  try { all = JSON.parse(localStorage.getItem(STORAGE_SYNCED_KEY) || '{}'); } catch (e) { all = {}; }
+  const built = new Date(BUILT_AT).getTime();
+  const fresh = {};
+  Object.keys(all).forEach(function(id) {
+    if (new Date(all[id].updated_at).getTime() > built) fresh[id] = all[id];
+  });
+  localStorage.setItem(STORAGE_SYNCED_KEY, JSON.stringify(fresh));
+  return fresh;
 }
 
 function savePending(pending) {
@@ -48,6 +64,7 @@ function clearBrowserData() {
   localStorage.removeItem(STORAGE_TOKEN_KEY);
   localStorage.removeItem(STORAGE_REPO_KEY);
   localStorage.removeItem(STORAGE_PENDING_KEY);
+  localStorage.removeItem(STORAGE_SYNCED_KEY);
   location.reload();
 }
 
@@ -65,6 +82,10 @@ window.onload = function() {
     localStorage.setItem(STORAGE_REPO_KEY, savedRepo);
   }
 
+  const synced = loadSynced();
+  Object.keys(synced).forEach(function(jobId) {
+    applyStatusToRow(jobId, synced[jobId].status);
+  });
   const pending = loadPending();
   Object.keys(pending).forEach(function(jobId) {
     applyStatusToRow(jobId, pending[jobId].status);
@@ -141,7 +162,7 @@ async function syncNow() {
     try {
       // no-store + a unique query: the browser (and GitHub's 60s cache) must not hand back an old file SHA,
       // or the write below is rejected with 409 "does not match".
-      const getResp = await fetch(readUrl + (readUrl.includes('?') ? '&' : '?') + '_=' + Date.now(), {
+      const getResp = await fetch(readUrl + (readUrl.includes('?') ? '&' : '?') + '_=' + Date.now() + Math.random().toString(36).slice(2, 6), {
         cache: "no-store",
         headers: { "Authorization": "Bearer " + token, "Accept": "application/vnd.github.v3+json" }
       });
@@ -173,6 +194,9 @@ async function syncNow() {
       if (!putResp.ok) throw await githubError("GitHub write failed", putResp);
 
       syncing = false;
+      const synced = loadSynced();
+      jobIds.forEach(function(id) { synced[id] = pending[id]; });
+      localStorage.setItem(STORAGE_SYNCED_KEY, JSON.stringify(synced));
       savePending({});
       syncBtn.disabled = false;
       syncBtn.innerText = 'Synced \u2713';

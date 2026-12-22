@@ -2,6 +2,7 @@
 in localStorage, so a hostile job title must never be able to run script."""
 import json
 import os
+from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 
@@ -87,7 +88,8 @@ def render_dashboard(ranked_jobs, cache, today_str, cfg, health=()):
         "\n.health { background: #fff3cd; border: 1px solid #ffeeba; padding: 10px 15px; border-radius: 6px; margin-bottom: 15px; }"
         "\n.health ul { margin: 6px 0 0 18px; padding: 0; }\n")
     branch_js = json.dumps(cfg["dashboard"].get("data_branch", "") or "").replace("</", "<\\/")
-    js = "const DATA_BRANCH = " + branch_js + ";\n" + (ASSETS / "dashboard.js").read_text(encoding="utf-8")
+    built_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    js = "const DATA_BRANCH = " + branch_js + ";\nconst BUILT_AT = " + json.dumps(built_at) + ";\n" + (ASSETS / "dashboard.js").read_text(encoding="utf-8")
     th = lambda i, kind, label: '<th onclick="sortTable(%d, \'%s\')">%s</th>' % (i, kind, label)  # noqa: E731
     return (
         "<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n"
