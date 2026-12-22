@@ -3,6 +3,8 @@
 # (see job_matcher/config.py).
 
 location:
+  # Drop postings outside Canada and the US (Europe, India, Mexico ...) instead of just scoring them lower.
+  exclude_outside_canada_us: true
   # Text that means "fine for me" (whole-word, case-insensitive).
   match: [calgary, alberta, remote, work from home, telecommute, distributed]
   # Country-only text is a weak signal.
