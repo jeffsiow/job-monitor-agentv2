@@ -130,3 +130,26 @@ sources:
     type: workable
     company: "Seeq"
     account: seeq
+
+  - name: suncor
+    type: workday
+    company: "Suncor"
+    tenant: suncor
+    wd_host: wd1
+    site: Suncor_External
+    locale: en-US
+    facets:
+      locations: ["872b510f21780100dbd16b1b125e0000"]
+      jobFamilyGroup: ["9d2afe7a0c5b0101cef5444b2d2c0000", "9d2afe7a0c5b0101cef5fe92489b0000"]
+
+  - name: cenovus
+    type: workday
+    company: "Cenovus"
+    tenant: cenovus
+    wd_host: wd3
+    site: careers
+    locale: en-US
+    facets:
+      locations: ["dc6e0791fba60160a6f31fd7f3699f28"]
+      workerSubType: ["dc6e0791fba601e388129f89cb695908"]
+      jobFamilyGroup: ["dc6e0791fba601a654bc724bda69b111", "dc6e0791fba601ae0bf6814bda69bd11"]
