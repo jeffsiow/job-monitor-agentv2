@@ -36,6 +36,12 @@ class Workday(unittest.TestCase):
         with self.assertRaises(RuntimeError):  # a failed first page is a failure, not "0 postings"
             fetch_workday(self.CFG, session=FakeSession(default=FakeResponse(status=500)))
 
+    def test_facets_are_sent(self):
+        seen = []
+        session = FakeSession(routes={"/jobs": lambda kw: (seen.append(kw["json"]), FakeResponse(workday_page(0, 1, total=1)))[1]})
+        fetch_workday({**self.CFG, "location_ids": ["L"], "facets": {"jobFamilyGroup": ["A", "B"]}}, session=session)
+        self.assertEqual(seen[0]["appliedFacets"], {"jobFamilyGroup": ["A", "B"], "locations": ["L"]})
+
     def test_429_is_retried_then_succeeds(self):
         from unittest import mock
         answers = [FakeResponse(status=429), FakeResponse(status=429), FakeResponse(workday_page(0, 2, total=2))]
@@ -233,9 +239,13 @@ class WorkdayConfigHelper(unittest.TestCase):
         spec.loader.exec_module(mod)
         e = mod.workday_entry("https://aveva.wd3.myworkdayjobs.com/en-GB/AVEVA_careers?locations=ce13858e525f100c6c92e5ed60dd0000&q=x")
         self.assertEqual((e["tenant"], e["wd_host"], e["site"], e["locale"]), ("aveva", "wd3", "AVEVA_careers", "en-GB"))
-        self.assertEqual(e["location_ids"], ["ce13858e525f100c6c92e5ed60dd0000"])
+        self.assertEqual(e["facets"], {"locations": ["ce13858e525f100c6c92e5ed60dd0000"]})
         e = mod.workday_entry("https://acme.wd1.myworkdayjobs.com/External?locations=a&locations=b")
-        self.assertEqual((e["site"], e["locale"], e["location_ids"]), ("External", "en-US", ["a", "b"]))
+        self.assertEqual((e["site"], e["locale"], e["facets"]), ("External", "en-US", {"locations": ["a", "b"]}))
+        e = mod.workday_entry("https://suncor.wd1.myworkdayjobs.com/en-US/Suncor_External/jobs?locations=L&jobFamilyGroup=A&jobFamilyGroup=B")
+        self.assertEqual((e["site"], e["facets"]), ("Suncor_External", {"locations": ["L"], "jobFamilyGroup": ["A", "B"]}))
+        e = mod.workday_entry("https://cenovus.wd3.myworkdayjobs.com/careers?workerSubType=W&q=pm")
+        self.assertEqual((e["site"], e["locale"], e["facets"]), ("careers", "en-US", {"workerSubType": ["W"]}))
         with self.assertRaises(ValueError):
             mod.workday_entry("https://example.com/jobs")
 

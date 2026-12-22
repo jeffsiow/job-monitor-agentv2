@@ -52,7 +52,11 @@ def fetch_workday(cfg, session=None, browser_factory=None):
     company = cfg.get("company", cfg["name"])
     tenant, wd_host, site = cfg["tenant"], cfg["wd_host"], cfg["site"]
     locale = cfg.get("locale", "en-US")
-    location_ids = cfg.get("location_ids", [])
+    # Facet filters exactly as the careers site puts them in its URL, e.g. facets: {locations: [...],
+    # jobFamilyGroup: [...], workerSubType: [...]}. location_ids is the older spelling for locations.
+    facets = {k: list(v if isinstance(v, (list, tuple)) else [v]) for k, v in (cfg.get("facets") or {}).items()}
+    if cfg.get("location_ids"):
+        facets.setdefault("locations", list(cfg["location_ids"]))
     max_postings = int(cfg.get("max_postings", 200))
 
     host = "https://" + tenant + "." + wd_host + ".myworkdayjobs.com"
@@ -64,17 +68,16 @@ def fetch_workday(cfg, session=None, browser_factory=None):
         browser_factory = BrowserPoster
     with contextlib.ExitStack() as stack:
         jobs = _collect(cfg, session, stack, browser_factory, api_url, detail_base, job_base_url, company,
-                        location_ids, max_postings, host + "/" + locale + "/" + site)
+                        facets, max_postings, host + "/" + locale + "/" + site)
     return jobs
 
 
-def _collect(cfg, session, stack, browser_factory, api_url, detail_base, job_base_url, company, location_ids, max_postings, landing_url):
+def _collect(cfg, session, stack, browser_factory, api_url, detail_base, job_base_url, company, facets, max_postings, landing_url):
     poster = None  # set once we have had to fall back to the browser
     jobs, offset, total = [], 0, None
     while offset < max_postings:
         payload = {"appliedFacets": {}, "limit": PAGE_SIZE, "offset": offset, "searchText": ""}
-        if location_ids:
-            payload["appliedFacets"]["locations"] = location_ids
+        payload["appliedFacets"].update(facets)
         if poster is not None:
             status, data = poster.post(api_url, payload)
         else:
