@@ -15,7 +15,7 @@ TITLE_HEADERS = ("job title", "title", "role", "position", "job", "name")
 COMPANY_HEADERS = ("company", "organization", "organisation", "employer")
 LOCATION_HEADERS = ("job location", "location", "city", "where")
 DATE_HEADERS = ("date first listed", "date listed", "date posted", "posted", "date")
-DATE_FORMATS = ("%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y", "%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%Y/%m/%d")
+DATE_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%Y/%m/%d")
 LINK_HEADERS = ("apply to job", "link", "url", "apply", "job link", "application")
 
 ROW_SELECTORS = [".dataRow", "[data-rowid]", "[role=row]"]
