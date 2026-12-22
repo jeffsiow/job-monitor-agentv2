@@ -3904,7 +3904,7 @@
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
     "last_seen": "2026-12-22",
-    "updated_at": "2026-12-08T18:00:07.064Z"
+    "updated_at": "2026-12-11T17:30:32.670Z"
   },
   "b9c42be37b5ca1cd": {
     "status": "dismissed",
@@ -4050,7 +4050,7 @@
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/8352_crp/support-specialist-enterprise",
     "last_seen": "2026-12-22",
-    "updated_at": "2026-12-08T18:00:46.689Z"
+    "updated_at": "2026-12-11T17:30:54.706Z"
   },
   "a31d920a2d720e2d": {
     "status": "dismissed",
@@ -4060,7 +4060,7 @@
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/8349_crp/delivery-senior-consultant",
     "last_seen": "2026-12-22",
-    "updated_at": "2026-12-08T18:01:00.079Z"
+    "updated_at": "2026-12-11T17:30:59.431Z"
   },
   "e379d8615384c68e": {
     "status": "dismissed",
@@ -4080,7 +4080,7 @@
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
     "last_seen": "2026-12-22",
-    "updated_at": "2026-12-08T18:01:01.909Z"
+    "updated_at": "2026-12-11T17:30:39.131Z"
   },
   "88b72e2d494b9240": {
     "status": "dismissed",
@@ -4123,22 +4123,24 @@
     "updated_at": "2026-12-08T18:01:04.337Z"
   },
   "2592c9ad4e837213": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4920585101",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:06:47.275Z"
   },
   "8ba276ce685d76be": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Hexagon SmartPlant 3D (S3D) Lead Administrator - Canada",
     "company": "Black & Veatch",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Calgary-Hexagon-SmartPlant-3D-%28S3D%29-Lead-Administrator-Canada-AB/1463215933/",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-11T17:30:39.534Z"
   },
   "77b4ea67f9994de0": {
     "status": "new",
@@ -4366,13 +4368,14 @@
     "last_seen": "2026-12-22"
   },
   "d1fa6c435875e13f": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Director Partner Business Development, Cloud Alliances - Microsoft",
     "company": "Cognite",
     "source": "cognite",
     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5060214101",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "updated_at": "2026-12-11T17:30:04.250Z"
   },
   "bf55e8dcf48d8de8": {
     "status": "new",
@@ -4582,13 +4585,14 @@
     "last_seen": "2026-12-22"
   },
   "a273af7a590788c8": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "OHS Business Services Coordinator",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "updated_at": "2026-12-11T17:30:04.671Z"
   },
   "3614364cb26eeaa5": {
     "status": "new",
@@ -4618,13 +4622,14 @@
     "last_seen": "2026-12-22"
   },
   "85648edaf5fbf480": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Functional Consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3248?lang=en-us",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "updated_at": "2026-12-11T17:31:01.480Z"
   },
   "f855f8348a446108": {
     "status": "new",
@@ -4753,22 +4758,24 @@
     "last_seen": "2026-12-18"
   },
   "7057bd8a83f78129": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Facility Asset Management Analyst",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-11T17:29:59.623Z"
   },
   "b4f72ddb9120ea07": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-08",
     "title": "Team Lead, Service Improvement",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-11T17:29:58.467Z"
   },
   "3579c2b92bb4632b": {
     "status": "new",
@@ -4798,13 +4805,14 @@
     "last_seen": "2026-12-10"
   },
   "ed7f6c20cf7af081": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Team Lead, Field Services",
     "company": "Ohmium",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/ohmium-team-lead-field-services-57FHNutmaIlO5e?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:01.271Z"
   },
   "908980cc5cc9ce1a": {
     "status": "new",
@@ -4825,40 +4833,44 @@
     "last_seen": "2026-12-17"
   },
   "ea91e847c543836c": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Senior/Staff Data Scientist (Power Flows)",
     "company": "Gridsight",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/gridsight-senior-staff-data-scientist-power-flows-q0fBFn5ML63fWK?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:13.605Z"
   },
   "d57aa6ef51c0f1f9": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Field Services, Engineer",
     "company": "Ohmium",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/ohmium-field-services-engineer-CErVl4paDmnDJ1?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:17.885Z"
   },
   "5d65e0323b8c5e57": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Senior Operations Data Analyst",
     "company": "KoBold Metals",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/kobold-metals-senior-operations-data-analyst-hJLVk2gkWd4z3V?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:10.525Z"
   },
   "5d2df70b196bcd82": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Engineer III",
     "company": "Nextracker",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/nextracker-engineer-iii-eGqw6qMKucjNdL?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:35.641Z"
   },
   "1217da87fe304a25": {
     "status": "new",
@@ -4870,13 +4882,14 @@
     "last_seen": "2026-12-10"
   },
   "34bb6e13450981df": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Senior Autonomy Technical Project Manager - Integrations",
     "company": "May Mobility",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/may-mobility-senior-autonomy-technical-project-manager-integrations-M6sR8vHef1DvxP?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:52.522Z"
   },
   "e64203984dfb1d82": {
     "status": "new",
@@ -4942,22 +4955,24 @@
     "last_seen": "2026-12-22"
   },
   "5b68d6a6a9a7c519": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Site Manager",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-11T17:30:31.464Z"
   },
   "30d45bef9542b6c1": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Leader, People Listening and Analytics",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-11T17:29:45.999Z"
   },
   "6a9bae76ce42af12": {
     "status": "new",
@@ -4987,13 +5002,14 @@
     "last_seen": "2026-12-10"
   },
   "f3640b9aa21b5a0b": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Technical Project Manager",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3470?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:39.905Z"
   },
   "fac8ad4b280fc2a2": {
     "status": "new",
@@ -5095,13 +5111,14 @@
     "last_seen": "2026-12-17"
   },
   "6801c554bced6a14": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-10",
     "title": "Public Agencies & Utilities West Segment Leader",
     "company": "Black & Veatch",
     "source": "black_veatch",
     "url": "https://careers.bv.com/job/Public-Agencies-&-Utilities-West-Segment-Leader/1464015833/",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "updated_at": "2026-12-11T17:30:52.952Z"
   },
   "cab704d7461806eb": {
     "status": "new",
@@ -5347,22 +5364,24 @@
     "last_seen": "2026-12-10"
   },
   "3e272d7507229464": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Team Leader, Training & Compliance",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-21",
+    "updated_at": "2026-12-11T17:29:57.831Z"
   },
   "3b7a64685ed07a0c": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Manager, Client Operations",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3107?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:29:46.527Z"
   },
   "958baf0fe1482141": {
     "status": "new",
@@ -5374,67 +5393,74 @@
     "last_seen": "2026-12-22"
   },
   "597c46b592fb8d03": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Roadway Operations Detours Leader",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-21",
+    "updated_at": "2026-12-11T17:29:58.949Z"
   },
   "737cb31a8d78f082": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Manager, Customer Insights",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3098?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:32.204Z"
   },
   "a4382fd701674000": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Manager, Customer Insights-On-site Philly",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3097?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:31:02.003Z"
   },
   "cbd04cc11f03cf9e": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Technical Consultant – Professional Services (Financial Services)",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3287?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:55.426Z"
   },
   "5254ca829418c0c0": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Technical Consultant – Professional Services (Financial Services)",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3278?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:53.656Z"
   },
   "e0475329df6370ec": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Technical Consultant – Professional Services (Financial Services)",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3277?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:54.091Z"
   },
   "e52b901bfb505800": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Functional Consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3247?lang=en-us",
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "updated_at": "2026-12-11T17:31:00.056Z"
   },
   "9dd29913eb3605f9": {
     "status": "new",
@@ -5446,13 +5472,14 @@
     "last_seen": "2026-12-22"
   },
   "974eaa8fbda937f9": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-11",
     "title": "Technical Consultant",
     "company": "SymphonyAI",
     "source": "symphonyai",
     "url": "https://globalcareers-symphonyai.icims.com/jobs/3215?lang=en-us",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-11",
+    "updated_at": "2026-12-11T17:30:55.979Z"
   },
   "46ff0cf31b31301f": {
     "status": "new",
@@ -5509,22 +5536,24 @@
     "last_seen": "2026-12-22"
   },
   "9414f77217aba4b3": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-12",
     "title": "Lead Consultant – Entra/M365",
     "company": "Apex Systems",
     "source": "apex_systems",
     "url": "https://www.apexsystems.com/job/3062069_crp/lead-consultant--entram365",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-14",
+    "updated_at": "2026-12-14T15:35:49.429Z"
   },
   "048e7c1cd29afbed": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-12",
     "title": "Traffic Engineering Tech 1 - Part-Time",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-14T15:35:49.148Z"
   },
   "c83fc0754903ebc6": {
     "status": "new",
@@ -5554,13 +5583,14 @@
     "last_seen": "2026-12-22"
   },
   "c25db22549314d4d": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-12",
     "title": "Finance Consultant",
     "company": "City of Calgary",
     "source": "city_of_calgary",
     "url": "https://recruiting.calgary.ca/psc/hcm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
-    "last_seen": "2026-12-20"
+    "last_seen": "2026-12-20",
+    "updated_at": "2026-12-14T15:35:48.773Z"
   },
   "a54e1d9f42dc8003": {
     "status": "new",
@@ -5698,22 +5728,24 @@
     "last_seen": "2026-12-22"
   },
   "81e67b57953ce3a5": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Head of Strategic Partnerships, Emerging Power Market Participants",
     "company": "ElectronX",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/electronx-head-of-strategic-partnerships-emerging-power-market-participants-fGMvvYBCxxHpvX?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:34.279Z"
   },
   "a035ddb3af0ba880": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Sr Staff Site Reliability Engineer",
     "company": "Archer",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/archer-sr-staff-site-reliability-engineer-GGTYQ9tdzG5S5m?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:44.319Z"
   },
   "28889386010f75fb": {
     "status": "new",
@@ -5806,58 +5838,64 @@
     "last_seen": "2026-12-22"
   },
   "90b7fdd45db74edd": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Head of Sales",
     "company": "Afresh",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/afresh-head-of-sales-DQKioyceusKqJr?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:15.821Z"
   },
   "13ff24d867e4a295": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "OEM Sales Director East",
     "company": "Enovix",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/enovix-oem-sales-director-east-qjw7IHM7aMqSA7?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:34.735Z"
   },
   "6efd69ce718a5ad2": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "MEP Quality Assurance Agent",
     "company": "Budderfly",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/budderfly-mep-quality-assurance-agent-kRqknQDTzHbXzb?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:39.117Z"
   },
   "c20ba3f70a6b693e": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Development Manager",
     "company": "Reactivate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/reactivate-development-manager-XOUZ69MgCAAp4R?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:40.567Z"
   },
   "557540f521f3e355": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Trust Services Specialist",
     "company": "GreenPlaces",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/greenplaces-trust-services-specialist-s8kqAWWdi5Kpmi?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:53.976Z"
   },
   "dff011875341ed43": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-16",
     "title": "Management Accountant",
     "company": "Renewable Energy Systems",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/renewable-energy-systems-management-accountant-9lgnL31ZorXCbb?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:54.755Z"
   },
   "1e086ad914a40ebb": {
     "status": "new",
@@ -6139,58 +6177,64 @@
     "last_seen": "2026-12-22"
   },
   "6f774c60a1e202f2": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "Sr. Lead, Marketing Strategy, Capital Formation",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-sr-lead-marketing-strategy-capital-formation-hYZ5PiZxa3XeBy?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:29.320Z"
   },
   "ade4891fa631cc71": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "Senior Principal, Industry Coverage & Advisory (Clean Fuels)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-senior-principal-industry-coverage-advisory-clean-fuels-0OGh0oe9b9cT6H?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:32.704Z"
   },
   "ee7c5ea1bf47e5ff": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "VP, Industry Coverage & Advisory (Distributed Generation)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-vp-industry-coverage-advisory-distributed-generation-JzqK3l0epLP57f?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:38.417Z"
   },
   "66a33c0e9ed60edd": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "Senior Principal, Industry Coverage & Advisory (Utilities/Transmission/Nuclear)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-senior-principal-industry-coverage-advisory-utilities-transmission-nuclear-ZyGpAE3KES4wxP?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:42.413Z"
   },
   "ad1e5bee98b4a94b": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "Senior Principal, Industry Coverage & Advisory (Manufacturing & Clean Tech)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-senior-principal-industry-coverage-advisory-manufacturing-clean-tech-jnoa48RMKo9dMo?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:48.787Z"
   },
   "85cdc6cfac4e6e6d": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-18",
     "title": "VP, Industry Coverage & Advisory (Mid-market IPPs)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-vp-industry-coverage-advisory-mid-market-ipps-UQVAnvwmuh74M3?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:56.773Z"
   },
   "56ca7fbc8f592e5f": {
     "status": "new",
@@ -6319,112 +6363,124 @@
     "last_seen": "2026-12-22"
   },
   "ff4f6f411551a121": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Field Sales Supervisor, Retail",
     "company": "Base Power Company",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/base-power-company-field-sales-supervisor-retail-HcMNPOnOkmPNBq?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:06:51.051Z"
   },
   "7e95da026e45e755": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Senior Strike Engineer",
     "company": "Oklo",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/oklo-senior-strike-engineer-beTFXVZpnT6INt?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:06:59.837Z"
   },
   "0e797632a7cc6555": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Senior Manager, Structuring (Tax/Preferred Equity)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-senior-manager-structuring-tax-preferred-equity-04GA4Qannmt8AL?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:02.675Z"
   },
   "42ca37d51a5f2f63": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Strike Engineer III",
     "company": "Oklo",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/oklo-strike-engineer-iii-QjODmemDJgW7NC?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:16.325Z"
   },
   "fb8aee097369554f": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Strike Engineer II",
     "company": "Oklo",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/oklo-strike-engineer-ii-qTRu1HwHFiCPbe?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:19.209Z"
   },
   "c4290a21fba15f74": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Senior Field Commissioning Engineer",
     "company": "Mantel",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/mantel-senior-field-commissioning-engineer-4p6m9PNbzOxU7T?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:33.231Z"
   },
   "d96079a7afebb577": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Director, Utility Partnerships (Remote, US)",
     "company": "Ohmconnect",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/ohmconnect-director-utility-partnerships-remote-o5AKmdkjv64iSQ?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:36.951Z"
   },
   "3f320d8349ed9af7": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Associate, Structuring (Debt Capital Markets)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-associate-structuring-debt-capital-markets-F5fQxvDTRaZoKW?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:43.603Z"
   },
   "4e722858d4301c9d": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Managing Director, Tax Investor Coverage",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-managing-director-tax-investor-coverage-CFausNZj6Uoaz2?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:44.933Z"
   },
   "8074f0ab804db52c": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Business Development Director",
     "company": "Flexe",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/flexe-business-development-director-8IXtQN5V74epL4?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:50.293Z"
   },
   "298d3c003e148c20": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Associate, Structuring (Tax/Preferred Equity)",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-associate-structuring-tax-preferred-equity-8VdAXOod6MDI89?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:53.170Z"
   },
   "c345a03970438a15": {
-    "status": "new",
+    "status": "dismissed",
     "first_seen": "2026-12-22",
     "title": "Principal, Tax & Advisory Partnerships",
     "company": "Crux Climate",
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/crux-climate-principal-tax-advisory-partnerships-1RHasw9jd3rrvx?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-22",
+    "updated_at": "2026-12-22T20:07:55.961Z"
   },
   "7a76b706f6b5c586": {
     "status": "new",
@@ -6884,5 +6940,45 @@
     "source": "climate_tech_list",
     "url": "https://www.climatetechlist.com/job/archive-senior-enterprise-account-executive-1NuNnvOpwer1z8?ref=ctl_iframe&utm_source=ctl_iframe&utm_medium=referral",
     "last_seen": "2026-12-22"
+  },
+  "b667a7e0cfc711d5": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:40.287Z"
+  },
+  "3c9a0da7cbe746f2": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:41.315Z"
+  },
+  "720e5227f73300db": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:42.039Z"
+  },
+  "e4f20cd5aa89591d": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:42.519Z"
+  },
+  "c927496b8e09372c": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:43.175Z"
+  },
+  "50ff552cf97f6061": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:44.997Z"
+  },
+  "2b820a07e18f561c": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:45.416Z"
+  },
+  "32235db49a360788": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:45.763Z"
+  },
+  "df59d8a1aa7a29dd": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:46.192Z"
+  },
+  "626d2e39cc66d46e": {
+    "status": "dismissed",
+    "updated_at": "2026-12-11T17:30:46.588Z"
   }
 }
