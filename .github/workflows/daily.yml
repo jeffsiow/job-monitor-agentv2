@@ -2,7 +2,11 @@ name: Daily Job Matcher
 
 on:
   schedule:
-    - cron: '0 13 * * *'   # 13:00 UTC = 6 AM MST / 7 AM MDT
+    # GitHub delays (and sometimes drops) scheduled runs that start at the top of the hour, when load is
+    # highest. So: odd minutes, and a second run as a backup. Runs are idempotent; the concurrency group
+    # below stops them overlapping. 12:17 UTC = 5:17 AM MST / 6:17 AM MDT.
+    - cron: '17 12 * * *'
+    - cron: '43 14 * * *'
   workflow_dispatch:
 
 permissions:
