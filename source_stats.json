@@ -1,11 +1,11 @@
 {
   "aveva": {
     "count": 4,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "cognite": {
     "count": 62,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "symphonyai": {
     "count": 10,
@@ -17,19 +17,19 @@
   },
   "flowmingo": {
     "count": 3,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "apex_systems": {
-    "count": 11,
-    "updated": "2026-12-23"
+    "count": 10,
+    "updated": "2026-12-24"
   },
   "autodesk": {
     "count": 1,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "black_veatch": {
     "count": 82,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "climate_tech_list": {
     "count": 226,
@@ -37,26 +37,26 @@
   },
   "kanin_energy": {
     "count": 1,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "city_of_calgary": {
     "count": 24,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "eavor": {
     "count": 0,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "seeq": {
     "count": 10,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "suncor": {
     "count": 12,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "cenovus": {
     "count": 11,
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   }
 }
